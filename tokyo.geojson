@@ -2989,6 +2989,60 @@
     },
     {
       "type": "Feature",
+      "id": "bic-camera-shibuya-est",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70208,
+          35.6598
+        ]
+      },
+      "properties": {
+        "kind": "pin",
+        "text": "Bic Camera Shibuya",
+        "hook": "batterie LP-E6 à port USB-C, stock non confirmé",
+        "note": "Batterie compatible LP-E6 à port USB-C intégré pour le 5D Mark III. Stock non confirmé.",
+        "color": "#CC79A7",
+        "resolution": 7.8,
+        "author": "agent",
+        "created": "2026-12-03T02:40:00Z",
+        "idea": {
+          "gmaps": { "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9%20%E6%B8%8B%E8%B0%B7%E6%9D%B1%E5%8F%A3%E5%BA%97" },
+          "category": "photo",
+          "name": "Bic Camera Shibuya Est",
+          "nameJa": "ビックカメラ 渋谷東口店",
+          "ward": "渋谷区",
+          "why": "Pour la batterie de l'EOS 5D Mark III qui se recharge en USB-C. Stock non confirmé : le jeudi 3 décembre 2026 à 11 h 29, le site de Bic Camera affichait la seule batterie de ce type à son catalogue, la SWIT PowerCell LP-E6P (SWLP-E6P, 9 680 ¥), en « △ お取り寄せ » (sur commande) dans ce magasin comme dans tous les autres, et un retrait ici seulement le dimanche 6 à 11 h, après le vol. C'est la grande enseigne photo la plus proche de Shibuya Scramble Square : demander au rayon appareils photo s'il y en a une en main, ou une autre marque. Aucun magasin de Tokyo consulté ce matin-là n'avait de stock confirmé en rayon.",
+          "practical": {
+            "à demander": "une batterie compatible LP-E6 avec port USB-C intégré ; au catalogue : SWIT PowerCell LP-E6P (SWLP-E6P), 9 680 ¥, 2 200 mAh, entrée USB-C 5 V, environ 260 min en USB-C, se charge aussi dans le chargeur Canon, « 5D3 » dans la liste de compatibilité",
+            "phrase": "「LP-E6互換バッテリーで、USB Type-Cで直接充電できるものはありますか？」",
+            "stock": "non confirmé : « △ お取り寄せ » sur le site à 11 h 29 le 3 déc. 2026",
+            "station": "Shibuya, côté sortie est d'après le nom du magasin (東口)",
+            "horaires": "10 h à 22 h tous les jours d'après OpenStreetMap, pas lu sur la fiche du magasin",
+            "adresse": "渋谷1-24-12 ; étage du rayon photo non lu"
+          },
+          "status": "todo",
+          "priority": 2,
+          "source": [
+            {
+              "url": "https://www.biccamera.com/bc/tenpo/SfrBcToriokiList.jsp?GOODS_NO=14852778",
+              "read": "2026-12-03",
+              "what": "Stock par magasin de la SWIT SWLP-E6P, en japonais, lu à 11 h 29 (heure du Japon) : « △ お取り寄せ » dans tous les magasins ; retrait sur réservation en ligne annoncé pour le 6 déc. 11 h à 渋谷東口店, le 5 déc. 11 h à 池袋本店."
+            },
+            {
+              "url": "https://www.biccamera.com/bc/item/14852778/",
+              "read": "2026-12-03",
+              "what": "Fiche produit, en japonais : SWIT PowerCell LP-E6P, 9 680 ¥, 2 200 mAh, 16 Wh, entrée USB-C 5 V, compatible avec le chargeur Canon, « 5D3 » dans la liste des boîtiers ; en stock en ligne."
+            }
+          ],
+          "coordinateSource": "OpenStreetMap node/1377643958 (ビックカメラ, branch 渋谷東口店) via Nominatim ; recoupé avec le géocodeur d'adresses du GSI pour 渋谷1-24-12 (139.702164, 35.659901), à environ 14 m",
+          "verify": true,
+          "verifyNote": "Stock non confirmé : le site l'annonce sur commande dans ce magasin. Horaires lus dans OpenStreetMap seulement, étage non lu, pas d'appel au magasin."
+        }
+      }
+    },
+    {
+      "type": "Feature",
       "id": "ts-tantan-tokyo",
       "geometry": {
         "type": "Point",
