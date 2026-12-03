@@ -1298,14 +1298,18 @@ async function main() {
     },
     paint: { 'text-color': '#f0f2f5', 'text-halo-color': C.halo, 'text-halo-width': 1.6 } })
 
-  // ---- taps: a place first, then a quartier en photo, then a landmark, then a zone (its note, or its ground while the zones are what is shown)
+  // ---- taps: a place or a quartier en photo first, then a landmark, then a zone (its note, or its ground while the zones are what is shown)
   map.on('click', event => {
     if (onStart) { const start = onStart; onStart = null; return start([event.lngLat.lng, event.lngLat.lat]) }
     if (crowd && map.getLayoutProperty('crowd', 'visibility') === 'visible') crowdAt(event.lngLat)
     const { x, y } = event.point
     const hits = map.queryRenderedFeatures([[x - 14, y - 14], [x + 14, y + 14]], { layers: ['homes', 'picked', 'dots', 'dots-back', 'names', 'quartiers', 'landmarks', 'zone-notes', 'zones-fill'] })
-    const near = source => hits.filter(h => h.source === source).sort((a, b) => { const d = h => { const p = map.project(h.geometry.coordinates); return Math.hypot(p.x - x, p.y - y) }; return d(a) - d(b) })[0]
-    const placed = near('homes') ?? near('places') ?? near('quartiers') ?? near('landmarks') ?? hits.find(h => h.source === 'zone-notes')
+    // how far a tap is from what it may mean: from a place's point, from a quartier's badge (which stands above its point)
+    const far = h => { const p = map.project(h.geometry.coordinates); return Math.hypot(p.x - x, p.y - (h.source === 'quartiers' ? 13 : 0) - y) }
+    const near = source => hits.filter(h => h.source === source).sort((a, b) => far(a) - far(b))[0]
+    // a place and a quartier's badge side by side: the one the tap is nearer to
+    const place = near('places'), quartier = near('quartiers')
+    const placed = near('homes') ?? (place && quartier ? (far(quartier) < far(place) ? quartier : place) : place ?? quartier) ?? near('landmarks') ?? hits.find(h => h.source === 'zone-notes')
     // a line comes after everything of his that is placed, and before a zone's ground, which a line crosses and which has its note to be opened by
     const lines = placed ? [] : linesAt(x, y, canHover ? 8 : 14)
     if (lit.size) { lit.clear(); light() }
