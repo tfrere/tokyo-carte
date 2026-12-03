@@ -3,7 +3,8 @@
     "id": "tokyo",
     "name": "Tokyo",
     "agenda": true,
-    "metro": true
+    "metro": true,
+    "quartiers": true
   },
   {
     "id": "kyoto",

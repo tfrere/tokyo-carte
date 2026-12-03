@@ -1,0 +1,1814 @@
+{
+  "schema": "tokyo-carte-quartiers/1",
+  "note": "Calque « Quartiers en photo » de la carte de Tokyo : les grands quartiers à photographier, chacun avec ce qu’il est, quoi photographier, quand, ce que décembre change, sa station et quelques photos. Pour ajouter ou corriger un quartier, modifier ce fichier seul (index.html le lit tel quel) : `name`, `ja`, `hook` (la ligne courte), `lat`/`lon` avec `coordinateSource`, les textes `why`, `shoot`, `when`, `december`, `station`, `practical` (libellé : texte), `keywords` (mots pour la recherche), `source` (pages lues, avec la date) et `photos`. Chaque photo vient de Wikimedia Commons : `thumb` (vignette de 500 px affichée dans la fiche), `full` (1280 px, ouverte au toucher), `page` (page du fichier, pour le crédit), `author`, `license`, `licenseUrl`, `date` de prise de vue, `caption`, et `focus` si le cadrage de la vignette doit être déplacé (valeur CSS object-position). Auteur, licence et adresses des images sont ceux que renvoie l’API de Commons (action=query, prop=imageinfo) ; les photos ne sont pas copiées dans ce dépôt.",
+  "read": "2026-12-03",
+  "quartiers": [
+    {
+      "name": "Shinjuku",
+      "ja": "新宿",
+      "hook": "néons, ruelles et gratte-ciel",
+      "lat": 35.69026,
+      "lon": 139.70051,
+      "coordinateSource": "OpenStreetMap node/2389061844 (JR新宿駅, gare JR de Shinjuku) via Nominatim",
+      "why": "Trois villes autour d’une même gare. À l’ouest, Nishi-Shinjuku : une forêt de tours de bureaux autour de la mairie de Tokyo. À l’est, les grands magasins, puis Kabukichō et son dédale d’enseignes au néon. Et, dans les interstices, des ruelles de comptoirs minuscules : Omoide Yokochō, Golden Gai. C’est le Tokyo vertical et saturé, celui qui dit le mieux l’échelle de la ville.",
+      "shoot": "La porte rouge de Kabukichō et ses enseignes empilées, de face, au grand-angle. Yasukuni-dōri pour le mur de néons au-dessus des taxis. Omoide Yokochō et Golden Gai au 50 mm : lanternes, fumée, comptoirs (demander avant de viser quelqu’un). D’en haut, la vue gratuite depuis la mairie, à 202 m, vers l’ouest et le Fuji.",
+      "when": "De nuit, et surtout à l’heure bleue : les enseignes sont allumées avant que le ciel soit noir, et le bleu équilibre le néon. Sous la pluie, le sol double les couleurs. Les tours de Nishi-Shinjuku se regardent plutôt de jour.",
+      "december": "Soleil couché vers 16 h 30, nuit vers 17 h : l’heure bleue tombe quand les rues sont pleines. Depuis la mairie, le soleil se couche juste à gauche du Fuji, que l’observatoire dit visible surtout de décembre à février : y être vers 15 h 45, en comptant 20 à 30 min d’attente.",
+      "station": "Shinjuku (lignes JR, Keiō, Odakyū, métro Marunouchi, Toei Shinjuku et Ōedo). Shinjuku-sanchōme (métro Marunouchi et Fukutoshin, Toei Shinjuku) pour le côté est.",
+      "practical": {
+        "mairie de Tokyo": "observatoires gratuits à 202 m, sans réservation. Sud : 9 h 30 à 22 h (entrée jusqu’à 21 h 30). Nord : 9 h 30 à 17 h 30. Fermés en décembre 2026 : le sud le 15, le nord les 14 et 28, les deux du 29 au 31. Trépied interdit.",
+        "rue piétonne": "une partie de Shinjuku 3-chōme, dimanches et jours fériés, 12 h à 17 h d’octobre à mars ; peut être suspendue par mauvais temps et en fin d’année."
+      },
+      "keywords": "kabukicho golden gai omoide yokocho tocho mairie observatoire nishi-shinjuku néon nuit",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/western-tokyo/shinjuku/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : tours de Nishi-Shinjuku à l’ouest, grands magasins et Kabukichō à l’est, observatoires de la mairie, lignes de la gare."
+        },
+        {
+          "url": "https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai/tenbou",
+          "read": "2026-12-03",
+          "what": "Mairie de Tokyo, en japonais : observatoires à 202 m, gratuits, horaires, jours de fermeture de décembre 2026, attente de 20 à 30 min, trépied interdit, Fuji à l’ouest visible surtout de décembre à février."
+        },
+        {
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/kotsu/doro/hoko.html",
+          "read": "2026-12-03",
+          "what": "Police de Tokyo, en japonais (page mise à jour le 12 décembre 2025) : jours, heures et tronçons des rues piétonnes d’Akihabara, de Ginza et de Shinjuku ; suspension possible par mauvais temps et en fin d’année."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "La porte rouge de Kabukichō et ses enseignes, de nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kabukicho_red_gate_and_colorful_neon_street_signs_at_night%2C_Shinjuku%2C_Tokyo%2C_Japan.jpg/500px-Kabukicho_red_gate_and_colorful_neon_street_signs_at_night%2C_Shinjuku%2C_Tokyo%2C_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kabukicho_red_gate_and_colorful_neon_street_signs_at_night%2C_Shinjuku%2C_Tokyo%2C_Japan.jpg/1280px-Kabukicho_red_gate_and_colorful_neon_street_signs_at_night%2C_Shinjuku%2C_Tokyo%2C_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Kabukicho_red_gate_and_colorful_neon_street_signs_at_night,_Shinjuku,_Tokyo,_Japan.jpg",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-06-06",
+          "width": 4950,
+          "height": 4411
+        },
+        {
+          "caption": "Façades et enseignes à l’heure bleue, vues depuis l’avenue Kōshū-kaidō",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Buildings_with_colorful_neon_street_signs_at_blue_hour%2C_Shinjuku%2C_Tokyo.jpg/500px-Buildings_with_colorful_neon_street_signs_at_blue_hour%2C_Shinjuku%2C_Tokyo.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Buildings_with_colorful_neon_street_signs_at_blue_hour%2C_Shinjuku%2C_Tokyo.jpg/1280px-Buildings_with_colorful_neon_street_signs_at_blue_hour%2C_Shinjuku%2C_Tokyo.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Buildings_with_colorful_neon_street_signs_at_blue_hour,_Shinjuku,_Tokyo.jpg",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-06-13",
+          "width": 4662,
+          "height": 3730
+        },
+        {
+          "caption": "Omoide Yokochō : comptoirs et lanternes, un soir de juillet",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Omoide_Yokocho_%2853149322177%29.jpg/500px-Omoide_Yokocho_%2853149322177%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Omoide_Yokocho_%2853149322177%29.jpg/1280px-Omoide_Yokocho_%2853149322177%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Omoide_Yokocho_(53149322177).jpg",
+          "author": "Dick Thomas Johnson",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-07-22",
+          "width": 6000,
+          "height": 4000
+        },
+        {
+          "caption": "Une ruelle de Golden Gai à la tombée de la nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2024-10-20_Shinjuku_Golden_Gai_at_night.jpg/500px-2024-10-20_Shinjuku_Golden_Gai_at_night.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2024-10-20_Shinjuku_Golden_Gai_at_night.jpg/1280px-2024-10-20_Shinjuku_Golden_Gai_at_night.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:2024-10-20_Shinjuku_Golden_Gai_at_night.jpg",
+          "author": "Alexkom000",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2024-10-20",
+          "width": 4961,
+          "height": 3307
+        },
+        {
+          "caption": "Depuis l’observatoire nord de la mairie, vers l’ouest",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Westward_view_from_Tokyo_Metropolitan_Government_Building_2024-09-05.jpg/500px-Westward_view_from_Tokyo_Metropolitan_Government_Building_2024-09-05.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Westward_view_from_Tokyo_Metropolitan_Government_Building_2024-09-05.jpg/1280px-Westward_view_from_Tokyo_Metropolitan_Government_Building_2024-09-05.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Westward_view_from_Tokyo_Metropolitan_Government_Building_2024-09-05.jpg",
+          "author": "Asanagi",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2024-09-05",
+          "width": 4032,
+          "height": 3024
+        },
+        {
+          "caption": "Les tours de Nishi-Shinjuku au-dessus de Yasukuni-dōri, sous la pluie",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Skyscrapers_of_Nishi_Shinjuku_over_Yasukuni-dori%2C_Shinjuku%2C_Tokyo%2C_Japan%2C_2024_May.jpg/500px-Skyscrapers_of_Nishi_Shinjuku_over_Yasukuni-dori%2C_Shinjuku%2C_Tokyo%2C_Japan%2C_2024_May.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Skyscrapers_of_Nishi_Shinjuku_over_Yasukuni-dori%2C_Shinjuku%2C_Tokyo%2C_Japan%2C_2024_May.jpg/1280px-Skyscrapers_of_Nishi_Shinjuku_over_Yasukuni-dori%2C_Shinjuku%2C_Tokyo%2C_Japan%2C_2024_May.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Nishi_Shinjuku_over_Yasukuni-dori,_Shinjuku,_Tokyo,_Japan,_2024_May.jpg",
+          "author": "Ximonic (Simo Räsänen)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-05-13",
+          "width": 4200,
+          "height": 2858
+        }
+      ]
+    },
+    {
+      "name": "Shibuya",
+      "ja": "渋谷",
+      "hook": "le carrefour, d’en bas et d’en haut",
+      "lat": 35.6595,
+      "lon": 139.7005,
+      "coordinateSource": "OpenStreetMap way/1335178864 (Shibuya Crossing, Wikidata Q21083961) via Nominatim",
+      "why": "Le carrefour le plus photographié du Japon : toutes les deux minutes, une vague de piétons le traverse dans tous les sens sous des écrans géants. Autour, des rues pleines d’enseignes (Center-gai), une ruelle de bars à lanternes (Nonbei Yokochō) et une tour récente, Shibuya Scramble Square, dont le toit ouvert, Shibuya Sky, donne à 360° sur la ville depuis environ 230 m.",
+      "shoot": "Le carrefour en pose lente, au ras du sol, pour le flou des passants devant les écrans ; puis d’en haut, depuis un café ou un bâtiment de la gare, pour le dessin des passages piétons. Center-gai sous la pluie, parapluies et néons. Nonbei Yokochō pour les lanternes. Shibuya Sky pour l’échelle : la Tokyo Tower à l’est, le parc Yoyogi et les tours de Shinjuku au nord.",
+      "when": "Le carrefour marche à toute heure ; le plus graphique est l’heure bleue, quand les écrans éclairent la foule. Shibuya Sky se joue au coucher du soleil : la lumière rasante vient du sud-ouest et éclaire de face la Tokyo Tower et les tours de Minato, comme sur la photo prise un 4 décembre à 16 h 08.",
+      "december": "Coucher du soleil vers 16 h 30 : pour Shibuya Sky, réserver en ligne un créneau d’entrée vers 15 h 40 (créneaux datés de 20 min, en vente deux semaines avant). Illuminations Ao no Dōkutsu du 11 au 27 décembre, de 17 h à 22 h : environ 500 000 lumières bleues, de Kōen-dōri à l’allée de zelkovas du parc Yoyogi.",
+      "station": "Shibuya (JR Yamanote, Keiō Inokashira, Tōkyū Tōyoko et Den-en-toshi, métro Ginza, Hanzōmon et Fukutoshin).",
+      "practical": {
+        "Shibuya Sky": "229 m, 10 h à 22 h 30 (dernière entrée 21 h 20). Billet en ligne 2 700 yens avant 15 h, 3 400 yens à partir de 15 h. Le toit peut fermer par mauvais temps.",
+        "appareil sur le toit": "autorisé avec une sangle au cou ; trépied, monopode, perche, sacs et chapeaux interdits, casiers au 46e étage. Lu dans un guide tiers qui résume la FAQ officielle : à confirmer sur place."
+      },
+      "keywords": "scramble crossing carrefour shibuya sky center gai nonbei yokocho hachiko vue observatoire",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/western-tokyo/shibuya/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : le carrefour (une vague de piétons toutes les deux minutes, à photographier d’en haut ou du sol), Shibuya Sky à environ 230 m, lignes de la gare."
+        },
+        {
+          "url": "https://www.gotokyo.org/en/spot/1749/index.html",
+          "read": "2026-12-03",
+          "what": "Fiche GO TOKYO de Shibuya Sky : horaires, dernière entrée."
+        },
+        {
+          "url": "https://www.shibuya-scramble-square.com/assets/pdf/about/20250325scsq.pdf",
+          "read": "2026-12-03",
+          "what": "Communiqué de Shibuya Scramble Square : hauteur de 229 m, tarifs des billets en ligne avant et après 15 h, créneaux de 20 min vendus deux semaines avant."
+        },
+        {
+          "url": "https://travel.tickmark.jp/ja/articles/shibuya-sky-tickets-guide/",
+          "read": "2026-12-03",
+          "what": "Guide tiers en japonais (mis à jour le 23 novembre 2026) qui résume la FAQ officielle : appareil photo avec sangle, trépieds, sacs et chapeaux interdits sur le toit, casiers au 46e étage. Source secondaire."
+        },
+        {
+          "url": "https://shibuya-aonodokutsu.jp/",
+          "read": "2026-12-03",
+          "what": "Site de l’illumination Ao no Dōkutsu SHIBUYA : dates, heures, parcours, nombre de lumières ; peut changer selon la pluie et l’affluence."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Le carrefour en pose lente, depuis la place Hachikō",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg/500px-Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg/1280px-Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg",
+          "author": "Benh LIEU SONG",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "date": "2018-10-09",
+          "width": 5853,
+          "height": 3902
+        },
+        {
+          "caption": "Le carrefour vu d’en haut, un 4 décembre à 17 h 11",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing%2C_Aerial.jpg/500px-Shibuya_Crossing%2C_Aerial.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing%2C_Aerial.jpg/1280px-Shibuya_Crossing%2C_Aerial.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Aerial.jpg",
+          "author": "David Kernan",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2023-12-04",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "caption": "La Tokyo Tower et les tours de Minato au soleil couchant, un 4 décembre à 16 h 08",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Minato_City%2C_Tokyo%2C_Japan.jpg/500px-Minato_City%2C_Tokyo%2C_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Minato_City%2C_Tokyo%2C_Japan.jpg/1280px-Minato_City%2C_Tokyo%2C_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Minato_City,_Tokyo,_Japan.jpg",
+          "author": "David Kernan",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2023-12-04",
+          "width": 5995,
+          "height": 3372
+        },
+        {
+          "caption": "Sur le toit de Shibuya Sky",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Taking_In_the_View%2C_Shibuya_Sky_Observation_Deck_%2853416648301%29.jpg/500px-Taking_In_the_View%2C_Shibuya_Sky_Observation_Deck_%2853416648301%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Taking_In_the_View%2C_Shibuya_Sky_Observation_Deck_%2853416648301%29.jpg/1280px-Taking_In_the_View%2C_Shibuya_Sky_Observation_Deck_%2853416648301%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Taking_In_the_View,_Shibuya_Sky_Observation_Deck_(53416648301).jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-10-19",
+          "width": 4032,
+          "height": 3024
+        },
+        {
+          "caption": "Nonbei Yokochō, ruelle de bars à lanternes",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shibuya_Nonbei_Yokocho_%2853085175407%29.jpg/500px-Shibuya_Nonbei_Yokocho_%2853085175407%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shibuya_Nonbei_Yokocho_%2853085175407%29.jpg/1280px-Shibuya_Nonbei_Yokocho_%2853085175407%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Nonbei_Yokocho_(53085175407).jpg",
+          "author": "Dick Thomas Johnson",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-04-22",
+          "width": 4000,
+          "height": 6000,
+          "focus": "50% 62%"
+        },
+        {
+          "caption": "Center-gai un après-midi de pluie",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Shibuya_Center_Gai_on_a_rainy_afternoon.jpg/500px-Shibuya_Center_Gai_on_a_rainy_afternoon.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Shibuya_Center_Gai_on_a_rainy_afternoon.jpg/1280px-Shibuya_Center_Gai_on_a_rainy_afternoon.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Center_Gai_on_a_rainy_afternoon.jpg",
+          "author": "Benlisquare",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2023-05-19",
+          "width": 4000,
+          "height": 3000
+        }
+      ]
+    },
+    {
+      "name": "Harajuku et Omotesandō",
+      "ja": "原宿・表参道",
+      "hook": "rue Takeshita, avenue d’architectes, forêt du sanctuaire",
+      "lat": 35.67116,
+      "lon": 139.70496,
+      "coordinateSource": "OpenStreetMap way/26604007 (rue Takeshita, Wikidata Q3179287) via Nominatim",
+      "why": "Trois ambiances à dix minutes de marche. La rue Takeshita, étroite, bondée, couverte d’enseignes : le berceau de la mode kawaii. L’avenue Omotesandō, large et bordée de grands arbres, où les marques ont fait construire leurs boutiques par des architectes connus (Tadao Andō pour Omotesandō Hills, SANAA pour Dior, Herzog & de Meuron pour Prada). Et, tout près de la gare, la forêt du sanctuaire Meiji et ses grands torii de bois.",
+      "shoot": "L’arche d’entrée de la rue Takeshita et la foule compacte derrière. Les miroirs à facettes de l’entrée du Tokyu Plaza, qui découpent la rue en éclats (au grand-angle). Les façades d’Omotesandō, une par une. Au sanctuaire Meiji, les torii dans la forêt et le mur de tonneaux de saké.",
+      "when": "La rue Takeshita en plein après-midi, quand elle est pleine. Le sanctuaire le matin, quand la lumière passe en biais entre les arbres. Omotesandō en fin de journée, quand les vitrines s’allument.",
+      "december": "Illuminations d’Omotesandō du 1er au 27 décembre, du coucher du soleil à 22 h : 154 zelkovas éclairés sur environ 1 km, du carrefour Jingūbashi au carrefour d’Omotesandō. Les deux passerelles de l’avenue sont fermées pendant l’événement : la vue en enfilade se fait depuis les passages piétons, pas depuis la passerelle de la photo d’août.",
+      "station": "Harajuku (JR Yamanote), Meiji-jingūmae (métro Chiyoda et Fukutoshin), Omotesandō (métro Ginza, Hanzōmon et Chiyoda).",
+      "keywords": "takeshita omotesando meiji jingu sanctuaire torii tokyu plaza kawaii architecture illuminations",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/western-tokyo/harajuku/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : rue Takeshita et mode kawaii, sanctuaire Meiji, accès par Harajuku et Meiji-jingūmae."
+        },
+        {
+          "url": "https://www.gotokyo.org/en/destinations/western-tokyo/aoyama-and-omotesando/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : avenue Omotesandō, architectes des boutiques (Andō, SANAA, Herzog & de Meuron), arbres illuminés en hiver, lignes de la station."
+        },
+        {
+          "url": "https://omotesando.or.jp/illumi/",
+          "read": "2026-12-03",
+          "what": "Association des commerçants d’Omotesandō, en japonais : illumination 2026 du 1er au 27 décembre, du coucher du soleil à 22 h, parcours, passerelles fermées."
+        },
+        {
+          "url": "https://www.shibukei.com/headline/20325/",
+          "read": "2026-12-03",
+          "what": "Shibuya Keizai Shimbun, en japonais : 154 zelkovas sur environ 1 km, dates et heures de l’illumination 2026."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "La foule dans les miroirs à facettes de l’entrée du Tokyu Plaza Omotesandō",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Street_crowd_reflecting_in_the_polyhedral_mirrors_of_the_station_Tokyu_Plaza_Omotesando%2C_Harajuku%2C_Tokyo%2C_Japan.jpg/500px-Street_crowd_reflecting_in_the_polyhedral_mirrors_of_the_station_Tokyu_Plaza_Omotesando%2C_Harajuku%2C_Tokyo%2C_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Street_crowd_reflecting_in_the_polyhedral_mirrors_of_the_station_Tokyu_Plaza_Omotesando%2C_Harajuku%2C_Tokyo%2C_Japan.jpg/1280px-Street_crowd_reflecting_in_the_polyhedral_mirrors_of_the_station_Tokyu_Plaza_Omotesando%2C_Harajuku%2C_Tokyo%2C_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Street_crowd_reflecting_in_the_polyhedral_mirrors_of_the_station_Tokyu_Plaza_Omotesando,_Harajuku,_Tokyo,_Japan.jpg",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-06-16",
+          "width": 5519,
+          "height": 4139
+        },
+        {
+          "caption": "L’entrée de la rue Takeshita",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Takeshita_Street.jpg/500px-Takeshita_Street.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Takeshita_Street.jpg/1280px-Takeshita_Street.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Takeshita_Street.jpg",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2024-11-17",
+          "width": 3072,
+          "height": 4080,
+          "focus": "50% 22%"
+        },
+        {
+          "caption": "L’avenue Omotesandō et ses zelkovas un soir d’août, depuis une passerelle",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Omotesando_Avenue_at_sunset_from_pedestrian_bridge%2C_Jingumae%2C_Shibuya%2C_Tokyo.jpg/500px-Omotesando_Avenue_at_sunset_from_pedestrian_bridge%2C_Jingumae%2C_Shibuya%2C_Tokyo.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Omotesando_Avenue_at_sunset_from_pedestrian_bridge%2C_Jingumae%2C_Shibuya%2C_Tokyo.jpg/1280px-Omotesando_Avenue_at_sunset_from_pedestrian_bridge%2C_Jingumae%2C_Shibuya%2C_Tokyo.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Omotesando_Avenue_at_sunset_from_pedestrian_bridge,_Jingumae,_Shibuya,_Tokyo.jpg",
+          "author": "gog.creator",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2026-08-05",
+          "width": 6240,
+          "height": 4160
+        },
+        {
+          "caption": "Un torii du sanctuaire Meiji, dans la forêt",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Meiji-jingu_Torii_1.jpg/500px-Meiji-jingu_Torii_1.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Meiji-jingu_Torii_1.jpg/1280px-Meiji-jingu_Torii_1.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Meiji-jingu_Torii_1.jpg",
+          "author": "Zairon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2018-04-05",
+          "width": 4592,
+          "height": 3448
+        },
+        {
+          "caption": "Tonneaux de saké offerts au sanctuaire Meiji",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sake_barrel_display_at_Meiji_Shrine%2C_Tokyo%2C_Japan.jpg/500px-Sake_barrel_display_at_Meiji_Shrine%2C_Tokyo%2C_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sake_barrel_display_at_Meiji_Shrine%2C_Tokyo%2C_Japan.jpg/1280px-Sake_barrel_display_at_Meiji_Shrine%2C_Tokyo%2C_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Sake_barrel_display_at_Meiji_Shrine,_Tokyo,_Japan.jpg",
+          "author": "Joli Rumi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2025-11-01",
+          "width": 4032,
+          "height": 2268
+        }
+      ]
+    },
+    {
+      "name": "Asakusa",
+      "ja": "浅草",
+      "hook": "portes rouges, lanternes, et la Skytree en face",
+      "lat": 35.71113,
+      "lon": 139.79637,
+      "coordinateSource": "OpenStreetMap way/173154849 (Kaminarimon, Wikidata Q2378708) via Nominatim",
+      "why": "Le Tokyo des temples et des échoppes. On entre par Kaminarimon, la porte du Tonnerre et sa lanterne rouge géante, on remonte la rue marchande Nakamise jusqu’à la porte Hōzōmon, la pagode à cinq étages et le pavillon principal du Sensō-ji. À deux pas, la Sumida : depuis le pont rouge Azuma-bashi, la Tokyo Skytree (634 m) et la sculpture dorée de Philippe Starck sur le toit de l’immeuble Asahi.",
+      "shoot": "Kaminarimon de face, la lanterne dans l’axe. Hōzōmon et la pagode : de jour pour la foule (une mer de parapluies quand il pleut), de nuit pour le rouge éclairé sur ciel noir. Les ruelles de restaurants, lanternes et tables dehors. Les pousse-pousse et leurs tireurs. Depuis la rive, la Skytree et l’immeuble Asahi au-dessus de l’eau.",
+      "when": "En journée pour la foule ; le soir, les portes et la pagode sont éclairées et l’allée se vide, comme sur les photos de nuit (le pavillon principal, lui, ferme à 17 h). Kaminarimon regarde le sud : en hiver elle est éclairée de face presque toute la journée. La Skytree est à l’est de la rivière : c’est en fin d’après-midi qu’elle prend la lumière.",
+      "december": "Vers 16 h, le soleil bas dore la Skytree et l’immeuble Asahi vus de la rive d’Asakusa ; vers 17 h, c’est l’heure bleue de la photo. Du 17 au 19 décembre, le marché aux hagoita (raquettes décorées) se tient au Sensō-ji.",
+      "station": "Asakusa (métro Ginza, Toei Asakusa, Tōbu Skytree Line). L’embarcadère des bateaux-bus est à trois minutes à pied.",
+      "practical": {
+        "Sensō-ji": "pavillon principal de 6 h 30 à 17 h d’octobre à mars (dès 6 h le reste de l’année)."
+      },
+      "keywords": "sensoji senso-ji kaminarimon nakamise hozomon pagode temple sumida skytree asahi azumabashi pousse-pousse",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/asakusa/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : Kaminarimon, Nakamise, Sensō-ji, pont Azuma-bashi, vue sur la Skytree et l’immeuble Asahi (sculpture de Philippe Starck), lignes de la station, embarcadère."
+        },
+        {
+          "url": "https://www.gotokyo.org/en/destinations/eastern-tokyo/skytree-and-around/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : Tokyo Skytree, 634 m."
+        },
+        {
+          "url": "https://www.senso-ji.jp/guide/guide01.html",
+          "read": "2026-12-03",
+          "what": "Site du Sensō-ji, en japonais : heures d’ouverture du pavillon principal."
+        },
+        {
+          "url": "https://www.senso-ji.jp/english/",
+          "read": "2026-12-03",
+          "what": "Site du Sensō-ji, en anglais : marché aux hagoita du 17 au 19 décembre."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Kaminarimon, la porte du Tonnerre, de nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Kaminarimon_the_Thunder_Gate_by_night_%289412266136%29.jpg/500px-Kaminarimon_the_Thunder_Gate_by_night_%289412266136%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Kaminarimon_the_Thunder_Gate_by_night_%289412266136%29.jpg/1280px-Kaminarimon_the_Thunder_Gate_by_night_%289412266136%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Kaminarimon_the_Thunder_Gate_by_night_(9412266136).jpg",
+          "author": "Maarten Heerlien",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2013-04-08",
+          "width": 7091,
+          "height": 4732
+        },
+        {
+          "caption": "La pagode à cinq étages et la porte Hōzōmon, de nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Five-storied_pagoda_and_Sens%C5%8D-ji_H%C5%8Dz%C5%8Dmon_at_night%2C_Asakusa%2C_Tokyo%2C_2016.jpg/500px-Five-storied_pagoda_and_Sens%C5%8D-ji_H%C5%8Dz%C5%8Dmon_at_night%2C_Asakusa%2C_Tokyo%2C_2016.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Five-storied_pagoda_and_Sens%C5%8D-ji_H%C5%8Dz%C5%8Dmon_at_night%2C_Asakusa%2C_Tokyo%2C_2016.jpg/1280px-Five-storied_pagoda_and_Sens%C5%8D-ji_H%C5%8Dz%C5%8Dmon_at_night%2C_Asakusa%2C_Tokyo%2C_2016.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Five-storied_pagoda_and_Sens%C5%8D-ji_H%C5%8Dz%C5%8Dmon_at_night,_Asakusa,_Tokyo,_2016.jpg",
+          "author": "DimiTalen",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2016-03-24",
+          "width": 6016,
+          "height": 4000
+        },
+        {
+          "caption": "Hōzōmon un jour de pluie",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hozomon_with_visitors_under_their_umbrellas%2C_a_rainy_day_in_Tokyo%2C_Japan.jpg/500px-Hozomon_with_visitors_under_their_umbrellas%2C_a_rainy_day_in_Tokyo%2C_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hozomon_with_visitors_under_their_umbrellas%2C_a_rainy_day_in_Tokyo%2C_Japan.jpg/1280px-Hozomon_with_visitors_under_their_umbrellas%2C_a_rainy_day_in_Tokyo%2C_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Hozomon_with_visitors_under_their_umbrellas,_a_rainy_day_in_Tokyo,_Japan.jpg",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-06-07",
+          "width": 5948,
+          "height": 3965
+        },
+        {
+          "caption": "Une ruelle de restaurants, le soir",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Asakusa_Restaurant_Street_%2853417128330%29.jpg/500px-Asakusa_Restaurant_Street_%2853417128330%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Asakusa_Restaurant_Street_%2853417128330%29.jpg/1280px-Asakusa_Restaurant_Street_%2853417128330%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Asakusa_Restaurant_Street_(53417128330).jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-10-20",
+          "width": 5712,
+          "height": 4284
+        },
+        {
+          "caption": "L’immeuble Asahi et la Skytree à l’heure bleue, depuis la rive d’Asakusa",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg/500px-Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg/1280px-Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon,_Sumida-ku,_Tokyo,_Japan.jpg",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-06-16",
+          "width": 4735,
+          "height": 3788
+        },
+        {
+          "caption": "Un pousse-pousse et son tireur",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rickshaw_in_Asakusa_%2853415727552%29.jpg/500px-Rickshaw_in_Asakusa_%2853415727552%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rickshaw_in_Asakusa_%2853415727552%29.jpg/1280px-Rickshaw_in_Asakusa_%2853415727552%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Rickshaw_in_Asakusa_(53415727552).jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-10-20",
+          "width": 5712,
+          "height": 4284
+        }
+      ]
+    },
+    {
+      "name": "Ueno et Ameyoko",
+      "ja": "上野・アメ横",
+      "hook": "un marché bruyant le long des voies",
+      "lat": 35.71002,
+      "lon": 139.77454,
+      "coordinateSource": "OpenStreetMap node/4496960001 (Ameya-Yokochō, Wikidata Q864815) via Nominatim",
+      "why": "Ameyoko est une rue de marché de 500 m qui suit les voies de la ligne Yamanote entre les gares d’Ueno et d’Okachimachi. Né du marché noir de l’après-guerre, il vend de tout, poisson, épices, vêtements, cosmétiques, et les vendeurs crient leurs prix. Juste à côté de la gare, le parc d’Ueno : musées, zoo et l’étang Shinobazu.",
+      "shoot": "Les enseignes « アメ横 » des entrées, la foule dans l’allée, les vendeurs derrière des étals couverts de prix au feutre, de près, au 50 mm. De nuit, les néons des entrées. Au parc, l’étang Shinobazu.",
+      "when": "En fin d’après-midi et en début de soirée, quand les étals sont éclairés et l’allée pleine.",
+      "december": "La nuit tombe vers 17 h, en pleine activité du marché : enseignes allumées et foule dans la même image. L’étang couvert de lotus de la photo est une image de septembre ; les lotus fleurissent en été.",
+      "station": "Ueno (JR Yamanote, métro Ginza et Hibiya), Keisei-Ueno ; Okachimachi (JR Yamanote) à l’autre bout d’Ameyoko.",
+      "keywords": "ameyoko ameya yokocho marché okachimachi parc ueno shinobazu étang musées",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/northern-tokyo/ueno/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : Ameyoko (500 m, ancien marché noir, le long des voies vers Okachimachi), parc d’Ueno, étang Shinobazu et ses lotus en été, lignes de la gare."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "L’entrée sud d’Ameyoko, le soir",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nighttime_Shoppers%2C_Ameyoko_Shopping_District%2C_Ueno_%2853415747937%29.jpg/500px-Nighttime_Shoppers%2C_Ameyoko_Shopping_District%2C_Ueno_%2853415747937%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nighttime_Shoppers%2C_Ameyoko_Shopping_District%2C_Ueno_%2853415747937%29.jpg/1280px-Nighttime_Shoppers%2C_Ameyoko_Shopping_District%2C_Ueno_%2853415747937%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Nighttime_Shoppers,_Ameyoko_Shopping_District,_Ueno_(53415747937).jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-10-16",
+          "width": 5712,
+          "height": 4284
+        },
+        {
+          "caption": "Ameyoko en fin d’après-midi",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ameyoko_Shopping_Streets%2C_Ueno_%2853416667926%29.jpg/500px-Ameyoko_Shopping_Streets%2C_Ueno_%2853416667926%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ameyoko_Shopping_Streets%2C_Ueno_%2853416667926%29.jpg/1280px-Ameyoko_Shopping_Streets%2C_Ueno_%2853416667926%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ameyoko_Shopping_Streets,_Ueno_(53416667926).jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-10-16",
+          "width": 5712,
+          "height": 4284
+        },
+        {
+          "caption": "Un étal d’Ameyoko : tout à 1 000 yens",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ameya_Yokocho_Shopping_Street_%2853074765369%29.jpg/500px-Ameya_Yokocho_Shopping_Street_%2853074765369%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ameya_Yokocho_Shopping_Street_%2853074765369%29.jpg/1280px-Ameya_Yokocho_Shopping_Street_%2853074765369%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ameya_Yokocho_Shopping_Street_(53074765369).jpg",
+          "author": "Dick Thomas Johnson",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-03-21",
+          "width": 6000,
+          "height": 4000
+        },
+        {
+          "caption": "L’entrée d’Ameyoko côté gare d’Ueno, de nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ameya-Yokocho_shopping_street_entrance_on_the_Ueno_Station_side_at_night_-_Ueno%2C_Taito_Ward%2C_Tokyo%2C_Japan_%282022-02-22_19.05.14_by_DLKR%29.jpg/500px-Ameya-Yokocho_shopping_street_entrance_on_the_Ueno_Station_side_at_night_-_Ueno%2C_Taito_Ward%2C_Tokyo%2C_Japan_%282022-02-22_19.05.14_by_DLKR%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ameya-Yokocho_shopping_street_entrance_on_the_Ueno_Station_side_at_night_-_Ueno%2C_Taito_Ward%2C_Tokyo%2C_Japan_%282022-02-22_19.05.14_by_DLKR%29.jpg/1280px-Ameya-Yokocho_shopping_street_entrance_on_the_Ueno_Station_side_at_night_-_Ueno%2C_Taito_Ward%2C_Tokyo%2C_Japan_%282022-02-22_19.05.14_by_DLKR%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ameya-Yokocho_shopping_street_entrance_on_the_Ueno_Station_side_at_night_-_Ueno,_Taito_Ward,_Tokyo,_Japan_(2022-02-22_19.05.14_by_DLKR).jpg",
+          "author": "DLKR",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2022-02-22",
+          "width": 3072,
+          "height": 4097,
+          "focus": "50% 40%"
+        },
+        {
+          "caption": "L’étang Shinobazu couvert de lotus, en septembre",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%22Pelican%22_Island_on_Shinobazu_pond%2C_Ueno_Zoo.jpg/500px-%22Pelican%22_Island_on_Shinobazu_pond%2C_Ueno_Zoo.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%22Pelican%22_Island_on_Shinobazu_pond%2C_Ueno_Zoo.jpg/1280px-%22Pelican%22_Island_on_Shinobazu_pond%2C_Ueno_Zoo.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%22Pelican%22_Island_on_Shinobazu_pond,_Ueno_Zoo.jpg",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2022-09-23",
+          "width": 4080,
+          "height": 3072
+        }
+      ]
+    },
+    {
+      "name": "Yanaka",
+      "ja": "谷中",
+      "hook": "le vieux Tokyo, à hauteur de piéton",
+      "lat": 35.72765,
+      "lon": 139.76717,
+      "coordinateSource": "OpenStreetMap way/33440592 (escalier Yūyake Dandan, Wikidata Q11430153) via Nominatim",
+      "why": "Un quartier du shitamachi, la ville basse, largement épargné par les guerres et les séismes : ruelles étroites, maisons de bois, temples, petits commerces. La rue marchande Yanaka Ginza aligne une soixantaine de boutiques sur 170 m, au pied de l’escalier Yūyake Dandan, « les marches du couchant ». À côté, le grand cimetière de Yanaka et ses allées d’arbres.",
+      "shoot": "Yanaka Ginza depuis le haut de l’escalier : la rue en contrebas, les toits, les fils électriques. Dans la rue, devantures et enseignes. Les portes et les pavillons des petits temples. Au cimetière, stèles et statues de pierre.",
+      "when": "L’après-midi, pour finir en haut des marches au coucher du soleil : l’escalier regarde l’ouest-sud-ouest, et le guide officiel conseille d’y être à ce moment-là.",
+      "december": "En décembre le soleil se couche presque dans l’axe de la rue, vers 16 h 30 : y être dès 16 h, la lumière rasante vient de face.",
+      "station": "Nippori (JR Yamanote, Keihin-Tōhoku et Jōban, Keisei, Nippori-Toneri Liner) ; Sendagi ou Nezu (métro Chiyoda).",
+      "keywords": "yanaka ginza yuyake dandan escalier cimetière temples shitamachi nippori yanesen",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : quartier épargné par les guerres et les séismes, Yanaka Ginza (environ 60 boutiques sur 170 m), escalier Yūyake Dandan au couchant, cimetière, lignes d’accès."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Yanaka Ginza vue du haut de l’escalier Yūyake Dandan",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Yanaka_Ginza_entrance.jpg/500px-Yanaka_Ginza_entrance.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Yanaka_Ginza_entrance.jpg/1280px-Yanaka_Ginza_entrance.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Yanaka_Ginza_entrance.jpg",
+          "author": "1904.CC",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2025-04-17",
+          "width": 4032,
+          "height": 3024
+        },
+        {
+          "caption": "L’entrée de Yanaka Ginza",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Yanaka_Ginza%2C_Yanaka_%2853417016334%29.jpg/500px-Yanaka_Ginza%2C_Yanaka_%2853417016334%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Yanaka_Ginza%2C_Yanaka_%2853417016334%29.jpg/1280px-Yanaka_Ginza%2C_Yanaka_%2853417016334%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Yanaka_Ginza,_Yanaka_(53417016334).jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-10-21",
+          "width": 2528,
+          "height": 1896
+        },
+        {
+          "caption": "L’escalier au bout de Yanaka Ginza",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Yanaka_Ginza_%2852493036385%29.jpg/500px-Yanaka_Ginza_%2852493036385%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Yanaka_Ginza_%2852493036385%29.jpg/1280px-Yanaka_Ginza_%2852493036385%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Yanaka_Ginza_(52493036385).jpg",
+          "author": "Dick Thomas Johnson",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2022-08-20",
+          "width": 4000,
+          "height": 6000,
+          "focus": "50% 55%"
+        },
+        {
+          "caption": "Statue de pierre au cimetière de Yanaka",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Yanaka_cemetery_4.jpg/500px-Yanaka_cemetery_4.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Yanaka_cemetery_4.jpg/1280px-Yanaka_cemetery_4.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Yanaka_cemetery_4.jpg",
+          "author": "Gustave67",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2018-07-13",
+          "width": 3648,
+          "height": 2736
+        },
+        {
+          "caption": "Le temple Renge-ji, à Yanaka",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Renge-ji_temple%2C_Yanaka%2C_Taito%2C_Japan_-_2019-05-03_%2849981310488%29.jpg/500px-Renge-ji_temple%2C_Yanaka%2C_Taito%2C_Japan_-_2019-05-03_%2849981310488%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Renge-ji_temple%2C_Yanaka%2C_Taito%2C_Japan_-_2019-05-03_%2849981310488%29.jpg/1280px-Renge-ji_temple%2C_Yanaka%2C_Taito%2C_Japan_-_2019-05-03_%2849981310488%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Renge-ji_temple,_Yanaka,_Taito,_Japan_-_2019-05-03_(49981310488).jpg",
+          "author": "Ron Frazier",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2019-05-03",
+          "width": 3933,
+          "height": 2950
+        }
+      ]
+    },
+    {
+      "name": "Akihabara",
+      "ja": "秋葉原",
+      "hook": "des immeubles couverts de personnages",
+      "lat": 35.6984,
+      "lon": 139.77262,
+      "coordinateSource": "OpenStreetMap node/9956308555 (JR秋葉原駅 電気街改札, sortie Electric Town de la gare JR) via Nominatim",
+      "why": "La « ville électrique » : marché noir de composants après la guerre, puis vitrine de l’électronique japonaise, aujourd’hui capitale des otaku, les passionnés de jeux, de mangas et d’anime. Pour l’œil, ce sont des immeubles entiers couverts d’affiches et de personnages géants le long de Chūō-dōri, et à l’opposé les allées très étroites du Radio Center, où l’on vend encore composants et matériel radio.",
+      "shoot": "Les façades de Chūō-dōri depuis le trottoir d’en face : au grand-angle pour l’empilement, au 50 mm pour isoler une affiche. Les allées du Radio Center, étals de composants sous les néons. Les enseignes verticales serrées, aux couleurs franches.",
+      "when": "À la tombée de la nuit, quand les panneaux s’éclairent ; de jour par ciel bleu, les couleurs claquent aussi. Le dimanche après-midi, Chūō-dōri est fermée aux voitures : on photographie depuis le milieu de la chaussée.",
+      "december": "Rue piétonne le dimanche de 13 h à 17 h : la dernière demi-heure tombe sur le coucher du soleil (vers 16 h 30) et l’allumage des façades. Elle peut être suspendue par mauvais temps et en fin d’année.",
+      "station": "Akihabara (JR Yamanote, Keihin-Tōhoku et Sōbu, métro Hibiya, Tsukuba Express), sortie Electric Town (電気街口).",
+      "practical": {
+        "rue piétonne": "Chūō-dōri, du carrefour Sotokanda 5-chōme au carrefour Mansei-bashi (environ 570 m), le dimanche de 13 h à 17 h d’octobre à mars."
+      },
+      "keywords": "akiba electric town chuo-dori radio center otaku anime manga jeux électronique",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : du marché noir de composants à la culture otaku, Radio Kaikan et Radio Center, lignes de la gare."
+        },
+        {
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/kotsu/doro/hoko.html",
+          "read": "2026-12-03",
+          "what": "Police de Tokyo, en japonais (page mise à jour le 12 décembre 2025) : jours, heures et tronçons des rues piétonnes d’Akihabara, de Ginza et de Shinjuku ; suspension possible par mauvais temps et en fin d’année."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Chūō-dōri à la tombée de la nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Akihabara_Night.jpg/500px-Akihabara_Night.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Akihabara_Night.jpg/1280px-Akihabara_Night.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Akihabara_Night.jpg",
+          "author": "ElHeineken",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2013-03-23",
+          "width": 5616,
+          "height": 3744
+        },
+        {
+          "caption": "Façades couvertes d’affiches, un matin de septembre",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Akihabara_15-09-2024_%281%29.jpg/500px-Akihabara_15-09-2024_%281%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Akihabara_15-09-2024_%281%29.jpg/1280px-Akihabara_15-09-2024_%281%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Akihabara_15-09-2024_(1).jpg",
+          "author": "BWard 1997",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2024-09-15",
+          "width": 4032,
+          "height": 3024
+        },
+        {
+          "caption": "Une allée du Radio Center",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Akihabara_Radio_Center_-_2013-06-15_15.34.28_%28by_Keiichi_Yasu%29.jpg/500px-Akihabara_Radio_Center_-_2013-06-15_15.34.28_%28by_Keiichi_Yasu%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Akihabara_Radio_Center_-_2013-06-15_15.34.28_%28by_Keiichi_Yasu%29.jpg/1280px-Akihabara_Radio_Center_-_2013-06-15_15.34.28_%28by_Keiichi_Yasu%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Akihabara_Radio_Center_-_2013-06-15_15.34.28_(by_Keiichi_Yasu).jpg",
+          "author": "Keiichi Yasu",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "date": "2013-06-15",
+          "width": 2640,
+          "height": 1760
+        },
+        {
+          "caption": "Enseignes empilées, à Akihabara",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Shop_signs_flood_in_Akihabara_%282016-05-21_05.19_by_guillermo_gavilla_%40Pixabay_1424672%29.jpg/500px-Shop_signs_flood_in_Akihabara_%282016-05-21_05.19_by_guillermo_gavilla_%40Pixabay_1424672%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Shop_signs_flood_in_Akihabara_%282016-05-21_05.19_by_guillermo_gavilla_%40Pixabay_1424672%29.jpg/1280px-Shop_signs_flood_in_Akihabara_%282016-05-21_05.19_by_guillermo_gavilla_%40Pixabay_1424672%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Shop_signs_flood_in_Akihabara_(2016-05-21_05.19_by_guillermo_gavilla_@Pixabay_1424672).jpg",
+          "author": "guillermo gavilla",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2016-05-21",
+          "width": 3008,
+          "height": 2000
+        }
+      ]
+    },
+    {
+      "name": "Ginza et Yūrakuchō",
+      "ja": "銀座・有楽町",
+      "hook": "vitrines, façades de verre, arches de brique",
+      "lat": 35.67122,
+      "lon": 139.76504,
+      "coordinateSource": "OpenStreetMap node/6346639685 (carrefour de Ginza 4-chōme) via Nominatim",
+      "why": "Le quartier des grands magasins et des maisons de luxe, bâti sur le site d’un atelier de monnaie d’argent de l’époque d’Edo. Au carrefour de Ginza 4-chōme, l’immeuble Wako et son horloge ; autour, des façades faites pour être regardées, comme la Maison Hermès en briques de verre. À cinq minutes, sous les voies de la gare de Yūrakuchō, des restaurants logés dans les arches de brique : l’envers du décor.",
+      "shoot": "Le carrefour de Ginza 4-chōme et l’horloge de Wako, à l’heure bleue. Les façades éclairées de l’intérieur, en cadrage serré. Chūō-dōri sans voitures le week-end : passants au milieu de la chaussée, perspective d’immeubles. Les arches de brique de Yūrakuchō.",
+      "when": "En fin de journée et de nuit : ces façades sont dessinées pour être vues éclairées. Le week-end à partir de midi pour l’avenue piétonne.",
+      "december": "Avenue piétonne samedi, dimanche et jours fériés de 12 h à 17 h : la fin du créneau tombe sur le coucher du soleil (vers 16 h 30) et l’allumage des vitrines. Elle peut être suspendue par mauvais temps et en fin d’année.",
+      "station": "Ginza (métro Ginza, Marunouchi et Hibiya), Ginza-itchōme (métro Yūrakuchō), Higashi-Ginza (métro Hibiya, Toei Asakusa) ; gare JR de Yūrakuchō à cinq minutes à pied.",
+      "practical": {
+        "avenue piétonne": "Chūō-dōri, du carrefour Ginza-dōri-guchi à Ginza 8-chōme (environ 1 100 m), samedi, dimanche et jours fériés, 12 h à 17 h d’octobre à mars."
+      },
+      "keywords": "ginza wako hermès chuo-dori piéton yurakucho gado-shita vitrines luxe architecture",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : histoire du quartier (atelier de monnaie d’argent d’Edo), grands magasins dont Wako, Maison Hermès, avenue piétonne le week-end, lignes d’accès, Yūrakuchō à cinq minutes."
+        },
+        {
+          "url": "https://www.ginza.jp/townguide/pedestrian-zone",
+          "read": "2026-12-03",
+          "what": "Association de Ginza, en japonais : jours et heures de l’avenue piétonne."
+        },
+        {
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/kotsu/doro/hoko.html",
+          "read": "2026-12-03",
+          "what": "Police de Tokyo, en japonais (page mise à jour le 12 décembre 2025) : jours, heures et tronçons des rues piétonnes d’Akihabara, de Ginza et de Shinjuku ; suspension possible par mauvais temps et en fin d’année."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Le carrefour de Harumi-dōri et Sotobori-dōri à l’heure bleue",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg/500px-Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg/1280px-Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-06-05",
+          "width": 4720,
+          "height": 3192
+        },
+        {
+          "caption": "Le carrefour de Ginza 4-chōme et l’horloge de Wako",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ginza_4-Chome_Crossing_2021-04-28.jpg/500px-Ginza_4-Chome_Crossing_2021-04-28.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ginza_4-Chome_Crossing_2021-04-28.jpg/1280px-Ginza_4-Chome_Crossing_2021-04-28.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg",
+          "author": "Asanagi",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2021-04-28",
+          "width": 3927,
+          "height": 2945
+        },
+        {
+          "caption": "La façade en briques de verre de la Maison Hermès, de nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Exterior_view_of_the_illuminated_facade_of_Maison_Herm%C3%A8s%2C_Ginza%2C_Tokyo%2C_Japan.jpg/500px-Exterior_view_of_the_illuminated_facade_of_Maison_Herm%C3%A8s%2C_Ginza%2C_Tokyo%2C_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Exterior_view_of_the_illuminated_facade_of_Maison_Herm%C3%A8s%2C_Ginza%2C_Tokyo%2C_Japan.jpg/1280px-Exterior_view_of_the_illuminated_facade_of_Maison_Herm%C3%A8s%2C_Ginza%2C_Tokyo%2C_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_illuminated_facade_of_Maison_Herm%C3%A8s,_Ginza,_Tokyo,_Japan.jpg",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-06-07",
+          "width": 5396,
+          "height": 3597
+        },
+        {
+          "caption": "Chūō-dōri sans voitures, un dimanche après-midi",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ginza_Sunday_Afternoon_%28July_19%2C_2020%29_%2850129212393%29.jpg/500px-Ginza_Sunday_Afternoon_%28July_19%2C_2020%29_%2850129212393%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ginza_Sunday_Afternoon_%28July_19%2C_2020%29_%2850129212393%29.jpg/1280px-Ginza_Sunday_Afternoon_%28July_19%2C_2020%29_%2850129212393%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ginza_Sunday_Afternoon_(July_19,_2020)_(50129212393).jpg",
+          "author": "Real Estate Japan",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2020-07-19",
+          "width": 6240,
+          "height": 4160
+        },
+        {
+          "caption": "Une rue de Ginza, le soir",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ginza_at_night%2C_Tokyo%2C_20240823_1919_5592.jpg/500px-Ginza_at_night%2C_Tokyo%2C_20240823_1919_5592.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ginza_at_night%2C_Tokyo%2C_20240823_1919_5592.jpg/1280px-Ginza_at_night%2C_Tokyo%2C_20240823_1919_5592.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ginza_at_night,_Tokyo,_20240823_1919_5592.jpg",
+          "author": "Jakub Hałun",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2024-08-23",
+          "width": 3600,
+          "height": 5391
+        },
+        {
+          "caption": "Sous les arches de brique de la voie ferrée, à Yūrakuchō",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Yurakucho_%2829242227107%29.jpg/500px-Yurakucho_%2829242227107%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Yurakucho_%2829242227107%29.jpg/1280px-Yurakucho_%2829242227107%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Yurakucho_(29242227107).jpg",
+          "author": "Fabio Achilli",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2018-07-28",
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "name": "Marunouchi et la gare de Tokyo",
+      "ja": "丸の内・東京駅",
+      "hook": "la gare de brique rouge entre les tours de verre",
+      "lat": 35.68115,
+      "lon": 139.76598,
+      "coordinateSource": "OpenStreetMap relation/4856156 (bâtiment Marunouchi de la gare de Tokyo) via Nominatim",
+      "why": "La façade de brique rouge de la gare de Tokyo, restaurée, face aux tours de verre et d’acier du quartier d’affaires : le contraste le plus net de la ville entre deux époques. Devant, une grande place piétonne, à deux pas du palais impérial ; à côté, l’avenue Naka-dōri, bordée d’arbres ; sous les deux dômes de la gare, des plafonds à reliefs.",
+      "shoot": "La gare de face depuis la place, au grand-angle. La gare d’en haut depuis le jardin du toit de KITTE, au 6e étage, gratuit : brique rouge, place et tours dans la même image. Le plafond des dômes, à la verticale. Naka-dōri en enfilade.",
+      "when": "À la tombée de la nuit, quand la façade est éclairée et les bureaux encore allumés. De jour, la façade regarde l’ouest : à l’ombre le matin, au soleil l’après-midi.",
+      "december": "Illuminations de Marunouchi jusqu’au 14 février : les arbres de Naka-dōri en or champagne sur environ 1,2 km, de 16 h à 24 h en décembre. Gyokō-dōri, l’avenue en face de la gare, est éclairée du 27 novembre au 25 décembre. Vers 17 h, on a à la fois l’heure bleue, la gare éclairée et les arbres illuminés.",
+      "station": "Tokyo (JR Yamanote et autres lignes JR, Shinkansen, métro Marunouchi), sorties Marunouchi.",
+      "practical": {
+        "jardin de KITTE": "toit du 6e étage, face à la gare, gratuit. En semaine 11 h à 23 h ; samedi, dimanche et jours fériés 11 h à 22 h. Peut fermer par mauvais temps."
+      },
+      "keywords": "gare de tokyo tokyo station kitte naka-dori nakadori illuminations brique dôme palais impérial",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/central-tokyo/tokyo-station-and-marunouchi/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : façade de brique rouge restaurée face aux tours, sorties Marunouchi à l’ouest vers le palais impérial, KITTE, lignes de la gare."
+        },
+        {
+          "url": "https://marunouchi.jp-kitte.jp/guide/facilities.jsp",
+          "read": "2026-12-03",
+          "what": "KITTE Marunouchi, en japonais : jardin du toit au 6e étage, gratuit, horaires, fermeture possible par mauvais temps."
+        },
+        {
+          "url": "https://www.marunouchi.com/lp/brightholiday2026/illumination/marunouchi_illumination_2026.pdf",
+          "read": "2026-12-03",
+          "what": "Marunouchi Illumination 2026, en japonais : dates, heures, longueur du parcours de Naka-dōri, dates de Gyokō-dōri."
+        },
+        {
+          "url": "https://www.gotokyo.org/en/spot/ev002/index.html",
+          "read": "2026-12-03",
+          "what": "Fiche GO TOKYO de Marunouchi Illumination : dates et couleur des lumières."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "La gare de Tokyo et sa place, vues depuis la JP Tower (KITTE)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Marunouchi_Central_Plaza_with_blue_sky%2C_Tokyo_station_and_Shin-Marunouchi_Building%2C_panoramic_view_from_JP_Tower%2C_Tokyo%2C_Japan.jpg/500px-Marunouchi_Central_Plaza_with_blue_sky%2C_Tokyo_station_and_Shin-Marunouchi_Building%2C_panoramic_view_from_JP_Tower%2C_Tokyo%2C_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Marunouchi_Central_Plaza_with_blue_sky%2C_Tokyo_station_and_Shin-Marunouchi_Building%2C_panoramic_view_from_JP_Tower%2C_Tokyo%2C_Japan.jpg/1280px-Marunouchi_Central_Plaza_with_blue_sky%2C_Tokyo_station_and_Shin-Marunouchi_Building%2C_panoramic_view_from_JP_Tower%2C_Tokyo%2C_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Marunouchi_Central_Plaza_with_blue_sky,_Tokyo_station_and_Shin-Marunouchi_Building,_panoramic_view_from_JP_Tower,_Tokyo,_Japan.jpg",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-06-13",
+          "width": 6115,
+          "height": 4077
+        },
+        {
+          "caption": "La façade éclairée, en décembre 2024",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2024_Tokyo_Station_Marunouchi_Building_at_night_%281%29.jpg/500px-2024_Tokyo_Station_Marunouchi_Building_at_night_%281%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2024_Tokyo_Station_Marunouchi_Building_at_night_%281%29.jpg/1280px-2024_Tokyo_Station_Marunouchi_Building_at_night_%281%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:2024_Tokyo_Station_Marunouchi_Building_at_night_(1).jpg",
+          "author": "Kakidai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-12",
+          "width": 2500,
+          "height": 1571
+        },
+        {
+          "caption": "Illuminations de Marunouchi, en décembre 2022",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Marunouchi_Illumination_2022_%2852646781944%29.jpg/500px-Marunouchi_Illumination_2022_%2852646781944%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Marunouchi_Illumination_2022_%2852646781944%29.jpg/1280px-Marunouchi_Illumination_2022_%2852646781944%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Marunouchi_Illumination_2022_(52646781944).jpg",
+          "author": "Dick Thomas Johnson",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2022-12-11",
+          "width": 6000,
+          "height": 4000
+        },
+        {
+          "caption": "Naka-dōri sous la pluie, en décembre 2019",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Marunouchi_Nakadori_Street_at_night_201912.jpg/500px-Marunouchi_Nakadori_Street_at_night_201912.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Marunouchi_Nakadori_Street_at_night_201912.jpg/1280px-Marunouchi_Nakadori_Street_at_night_201912.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Marunouchi_Nakadori_Street_at_night_201912.jpg",
+          "author": "Wpcpey",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2019-12",
+          "width": 2736,
+          "height": 1824
+        },
+        {
+          "caption": "Le plafond d’un des deux dômes de la gare",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Relief_of_North_and_South_domes_in_Tokyo_station.JPG/500px-Relief_of_North_and_South_domes_in_Tokyo_station.JPG",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Relief_of_North_and_South_domes_in_Tokyo_station.JPG/1280px-Relief_of_North_and_South_domes_in_Tokyo_station.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Relief_of_North_and_South_domes_in_Tokyo_station.JPG",
+          "author": "名無し野電車区",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "2012-10-04",
+          "width": 3872,
+          "height": 2592
+        },
+        {
+          "caption": "La gare et les tours de nuit, depuis la JP Tower (KITTE)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tokyo_Station_Marunouchi_Building_Night_view1_201912.jpg/500px-Tokyo_Station_Marunouchi_Building_Night_view1_201912.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tokyo_Station_Marunouchi_Building_Night_view1_201912.jpg/1280px-Tokyo_Station_Marunouchi_Building_Night_view1_201912.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Station_Marunouchi_Building_Night_view1_201912.jpg",
+          "author": "Wpcpey",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2019-12",
+          "width": 4032,
+          "height": 3024
+        }
+      ]
+    },
+    {
+      "name": "Roppongi",
+      "ja": "六本木",
+      "hook": "la ville vue d’en haut, la Tokyo Tower en face",
+      "lat": 35.66046,
+      "lon": 139.72928,
+      "coordinateSource": "OpenStreetMap way/153924771 (Roppongi Hills Mori Tower, Wikidata Q1771772) via Nominatim",
+      "why": "Deux visages : un quartier de sorties bruyant autour du carrefour de Roppongi, sous l’autoroute surélevée, et deux grands ensembles récents, Roppongi Hills et Tokyo Midtown, avec leurs musées. Pour la photo, l’intérêt est la Mori Tower de Roppongi Hills : au 52e étage, l’observatoire intérieur Tokyo City View donne sur toute la ville, la Tokyo Tower au premier plan.",
+      "shoot": "Depuis Tokyo City View : la Tokyo Tower au milieu de la nappe d’immeubles, les silhouettes des visiteurs devant les vitres. En bas, la rue Keyakizaka et ses arbres, la Tokyo Tower dans l’axe. Le carrefour de Roppongi sous l’autoroute, de nuit.",
+      "when": "Monter avant le coucher du soleil et rester jusqu’à la nuit : la Tokyo Tower est à l’est, donc éclairée de face par le soleil couchant, puis elle s’allume. Derrière une vitre, coller l’objectif au verre pour éviter les reflets.",
+      "december": "Coucher du soleil vers 16 h 30 : monter vers 15 h 45. Illuminations de Keyakizaka « Snow & Blue » jusqu’au 25 décembre, de 17 h à 22 h : environ 970 000 LED sur 400 m, avec la Tokyo Tower au bout de la rue comme sur les photos de décembre 2024.",
+      "station": "Roppongi (métro Hibiya, Toei Ōedo) ; Nogizaka (métro Chiyoda) à courte distance.",
+      "practical": {
+        "Tokyo City View": "52e étage de la Mori Tower, en intérieur, 10 h à 22 h (dernière entrée 21 h 30). Un avis du 2 décembre 2026 sur le site annonce des horaires particuliers pour la fin d’année et le Nouvel An (non lu). Tarif non vérifié."
+      },
+      "keywords": "roppongi hills mori tower tokyo city view keyakizaka illuminations midtown vue observatoire",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/southern-tokyo/roppongi/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : les deux visages du quartier, carrefour sous l’autoroute, Roppongi Hills (Mori Tower, Tokyo City View en intérieur), illuminations de Keyakizaka, lignes d’accès."
+        },
+        {
+          "url": "https://tcv.roppongihills.com/en/",
+          "read": "2026-12-03",
+          "what": "Tokyo City View, en anglais : 52e étage, 10 h à 22 h, dernière entrée 21 h 30 ; avis du 2 décembre 2026 sur les horaires de fin d’année."
+        },
+        {
+          "url": "https://www.roppongihills.com/sp/christmashills/102/",
+          "read": "2026-12-03",
+          "what": "Roppongi Hills, en japonais : illumination de Keyakizaka 2026, dates, heures, longueur, nombre de LED ; les heures peuvent changer selon l’affluence."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Illuminations de Keyakizaka, la Tokyo Tower au bout de la rue (décembre 2024)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Roppongi_Hills_Keyakizaka_Illumination_2024_%283%29.jpg/500px-Roppongi_Hills_Keyakizaka_Illumination_2024_%283%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Roppongi_Hills_Keyakizaka_Illumination_2024_%283%29.jpg/1280px-Roppongi_Hills_Keyakizaka_Illumination_2024_%283%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Roppongi_Hills_Keyakizaka_Illumination_2024_(3).jpg",
+          "author": "Kakidai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-12",
+          "width": 2500,
+          "height": 1454
+        },
+        {
+          "caption": "Keyakizaka en décembre 2024",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Roppongi_Hills_Keyakizaka_Illumination_2024_%285%29.jpg/500px-Roppongi_Hills_Keyakizaka_Illumination_2024_%285%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Roppongi_Hills_Keyakizaka_Illumination_2024_%285%29.jpg/1280px-Roppongi_Hills_Keyakizaka_Illumination_2024_%285%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Roppongi_Hills_Keyakizaka_Illumination_2024_(5).jpg",
+          "author": "Kakidai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-12",
+          "width": 2500,
+          "height": 1648
+        },
+        {
+          "caption": "La Tokyo Tower au crépuscule, depuis la Mori Tower",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/View_from_Roppongi_Hills_Mori_Tower_at_dusk_P2187510.jpg/500px-View_from_Roppongi_Hills_Mori_Tower_at_dusk_P2187510.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/View_from_Roppongi_Hills_Mori_Tower_at_dusk_P2187510.jpg/1280px-View_from_Roppongi_Hills_Mori_Tower_at_dusk_P2187510.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:View_from_Roppongi_Hills_Mori_Tower_at_dusk_P2187510.jpg",
+          "author": "Kestrel",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-02-18",
+          "width": 2560,
+          "height": 1920
+        },
+        {
+          "caption": "La Tokyo Tower dans la nappe d’immeubles, depuis la Mori Tower",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tokyo_Tower_as_seen_from_Mori_Tower.jpg/500px-Tokyo_Tower_as_seen_from_Mori_Tower.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tokyo_Tower_as_seen_from_Mori_Tower.jpg/1280px-Tokyo_Tower_as_seen_from_Mori_Tower.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_as_seen_from_Mori_Tower.jpg",
+          "author": "Daniel L. Lu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2017-08-25",
+          "width": 7135,
+          "height": 4813
+        },
+        {
+          "caption": "Silhouettes devant les vitres de Tokyo City View",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Tokyo_City_View_P5144278.jpg/500px-Tokyo_City_View_P5144278.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Tokyo_City_View_P5144278.jpg/1280px-Tokyo_City_View_P5144278.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tokyo_City_View_P5144278.jpg",
+          "author": "Kestrel",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2018-05-14",
+          "width": 2560,
+          "height": 1920
+        },
+        {
+          "caption": "Le carrefour de Roppongi sous l’autoroute, de nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/JAP_Tokio_Roppongi_1.jpg/500px-JAP_Tokio_Roppongi_1.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/JAP_Tokio_Roppongi_1.jpg/1280px-JAP_Tokio_Roppongi_1.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:JAP_Tokio_Roppongi_1.jpg",
+          "author": "Grueslayer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2014-09-19",
+          "width": 3264,
+          "height": 1840
+        }
+      ]
+    },
+    {
+      "name": "Shiba et la Tokyo Tower",
+      "ja": "芝・東京タワー",
+      "hook": "un temple de 1393 au pied de la tour",
+      "lat": 35.65728,
+      "lon": 139.74834,
+      "coordinateSource": "OpenStreetMap way/744348814 (Zōjō-ji, Wikidata Q249139) via Nominatim",
+      "why": "La Tokyo Tower, 333 m, construite en 1958 sur le modèle de la tour Eiffel, et à ses pieds le Zōjō-ji, temple fondé en 1393. Le grand toit de tuiles devant le treillis rouge et blanc : le Tokyo ancien et le Tokyo moderne dans le même cadre. Autour, les pelouses du parc de Shiba.",
+      "shoot": "Le pavillon principal du Zōjō-ji avec la tour derrière, depuis la cour, en reculant. La porte Sangedatsumon, rouge. La tour en contre-plongée depuis son pied, et entre les arbres depuis le parc de Shiba. De nuit, la tour éclairée.",
+      "when": "Le matin : le pavillon regarde l’est, il est éclairé de face, et la tour derrière lui aussi. L’après-midi, la même vue est à contre-jour. Le soir, la tour s’allume.",
+      "december": "Soleil bas toute la journée (environ 32° au plus haut, à midi) : la lumière du matin reste rasante longtemps. La nuit tombe vers 17 h, la tour éclairée se photographie donc dès la fin d’après-midi. Par temps clair, le guide officiel dit qu’on voit le Fuji depuis ses plateformes.",
+      "station": "Akabanebashi (Toei Ōedo, 5 min de la tour), Onarimon (Toei Mita, 6 min), Daimon (Toei Ōedo et Asakusa, 10 min), Hamamatsuchō (JR Yamanote et Keihin-Tōhoku, 15 min).",
+      "practical": {
+        "Tokyo Tower": "Main Deck (150 m) de 9 h à 23 h, dernière entrée 22 h 30. Tarif non vérifié."
+      },
+      "keywords": "tokyo tower tour zojoji zojo-ji temple shiba parc sangedatsumon",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/southern-tokyo/tokyo-tower-and-around/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : Tokyo Tower (1958, 333 m, plateformes à 150 et 250 m, Fuji visible par temps clair), Zōjō-ji fondé en 1393, parc de Shiba, stations et temps de marche."
+        },
+        {
+          "url": "https://www.tokyotower.co.jp/en/price/",
+          "read": "2026-12-03",
+          "what": "Site de la Tokyo Tower : horaires du Main Deck affichés le 3 décembre 2026."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Le pavillon principal du Zōjō-ji et la Tokyo Tower, en janvier",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Z%C5%8Dj%C5%8D-ji_Main_Hall_and_Tokyo_Tower.jpg/500px-Tokyo_Z%C5%8Dj%C5%8D-ji_Main_Hall_and_Tokyo_Tower.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Z%C5%8Dj%C5%8D-ji_Main_Hall_and_Tokyo_Tower.jpg/1280px-Tokyo_Z%C5%8Dj%C5%8D-ji_Main_Hall_and_Tokyo_Tower.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Z%C5%8Dj%C5%8D-ji_Main_Hall_and_Tokyo_Tower.jpg",
+          "author": "Ymblanter",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2018-01-09",
+          "width": 3516,
+          "height": 2574
+        },
+        {
+          "caption": "Le Zōjō-ji par ciel bleu",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2018_Z%C5%8Dj%C5%8D-ji_2.jpg/500px-2018_Z%C5%8Dj%C5%8D-ji_2.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2018_Z%C5%8Dj%C5%8D-ji_2.jpg/1280px-2018_Z%C5%8Dj%C5%8D-ji_2.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:2018_Z%C5%8Dj%C5%8D-ji_2.jpg",
+          "author": "Kakidai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2018-10",
+          "width": 2500,
+          "height": 1716
+        },
+        {
+          "caption": "La porte Sangedatsumon du Zōjō-ji",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Zojo-ji_sanmon.jpg/500px-Zojo-ji_sanmon.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Zojo-ji_sanmon.jpg/1280px-Zojo-ji_sanmon.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Zojo-ji_sanmon.jpg",
+          "author": "KENPEI",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "date": "2010-05-21",
+          "width": 3264,
+          "height": 2448
+        },
+        {
+          "caption": "La tour éclairée, vue d’en bas",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tokyo_tower_from_below_at_night.jpg/500px-Tokyo_tower_from_below_at_night.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tokyo_tower_from_below_at_night.jpg/1280px-Tokyo_tower_from_below_at_night.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tokyo_tower_from_below_at_night.jpg",
+          "author": "Immanuelle",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2023-08-13",
+          "width": 3024,
+          "height": 4032,
+          "focus": "50% 45%"
+        },
+        {
+          "caption": "La tour depuis le parc de Shiba, en hiver",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tokyo_Tower_seen_from_Shiba_Park.jpg/500px-Tokyo_Tower_seen_from_Shiba_Park.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tokyo_Tower_seen_from_Shiba_Park.jpg/1280px-Tokyo_Tower_seen_from_Shiba_Park.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_seen_from_Shiba_Park.jpg",
+          "author": "Ymblanter",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2018-01-09",
+          "width": 2736,
+          "height": 3648,
+          "focus": "50% 55%"
+        }
+      ]
+    },
+    {
+      "name": "Odaiba",
+      "ja": "お台場",
+      "hook": "la baie, le Rainbow Bridge et la ville en face",
+      "lat": 35.63108,
+      "lon": 139.77735,
+      "coordinateSource": "OpenStreetMap relation/13893938 (parc marin d’Odaiba, Wikidata Q5368576) via Nominatim",
+      "why": "Une île artificielle de la baie de Tokyo, créée dans les années 1850 pour défendre la ville, devenue quartier de loisirs. Son intérêt pour la photo est le recul : depuis la plage du parc marin, on a le Rainbow Bridge et toute la ligne des tours de l’autre côté de l’eau. S’y ajoutent une réplique de la statue de la Liberté et l’immeuble de Fuji TV.",
+      "shoot": "Le Rainbow Bridge depuis la plage ou la promenade, la Tokyo Tower derrière. La statue de la Liberté devant le pont. Au crépuscule, les silhouettes des promeneurs sur le sable. Le Yurikamome, train aérien, donne une autre vue du pont.",
+      "when": "En fin de journée : le soleil se couche au sud-ouest, à gauche du pont vu de la plage, puis le pont et la ville s’allument en face. C’est un lieu d’heure bleue et de pose longue (à poser sur une rambarde à défaut de trépied).",
+      "december": "Coucher du soleil vers 16 h 30. Depuis mars 2026, un spectacle de fontaines gratuit, Tokyo Aqua Symphony, joue chaque jour au parc marin, éclairé après le coucher du soleil (horaires sur son site officiel, non vérifiés ici). Les éclairages spéciaux du pont et les événements de décembre n’ont pas été vérifiés.",
+      "station": "Odaiba-kaihinkōen (Yurikamome) ; Tokyo Teleport (ligne Rinkai) ; bateau-bus depuis Asakusa ou Hinode.",
+      "keywords": "odaiba rainbow bridge baie plage statue de la liberté fuji tv yurikamome fontaines",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/southern-tokyo/odaiba/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : île créée dans les années 1850, Rainbow Bridge de nuit, statue de la Liberté, immeuble Fuji TV, Tokyo Aqua Symphony (ouvert en mars 2026, gratuit, chaque jour), Yurikamome, ligne Rinkai et bateaux-bus."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Le Rainbow Bridge de nuit, depuis Odaiba",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Rainbow_Bridge_by_night_seen_from_Odaiba_side.jpg/500px-Rainbow_Bridge_by_night_seen_from_Odaiba_side.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Rainbow_Bridge_by_night_seen_from_Odaiba_side.jpg/1280px-Rainbow_Bridge_by_night_seen_from_Odaiba_side.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Rainbow_Bridge_by_night_seen_from_Odaiba_side.jpg",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "width": 5069,
+          "height": 4414
+        },
+        {
+          "caption": "Le Rainbow Bridge et la Tokyo Tower, de nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Views_of_Rainbow_Bridge_and_Tokyo_Tower_from_Odaiba_at_night_2013-09-11.jpg/500px-Views_of_Rainbow_Bridge_and_Tokyo_Tower_from_Odaiba_at_night_2013-09-11.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Views_of_Rainbow_Bridge_and_Tokyo_Tower_from_Odaiba_at_night_2013-09-11.jpg/1280px-Views_of_Rainbow_Bridge_and_Tokyo_Tower_from_Odaiba_at_night_2013-09-11.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Views_of_Rainbow_Bridge_and_Tokyo_Tower_from_Odaiba_at_night_2013-09-11.jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2013-09-11",
+          "width": 4161,
+          "height": 2756
+        },
+        {
+          "caption": "La plage du parc marin un 25 décembre, le pont au fond",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Odaiba_Marine_Park_%2852651882267%29.jpg/500px-Odaiba_Marine_Park_%2852651882267%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Odaiba_Marine_Park_%2852651882267%29.jpg/1280px-Odaiba_Marine_Park_%2852651882267%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Odaiba_Marine_Park_(52651882267).jpg",
+          "author": "Dick Thomas Johnson",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2022-12-25",
+          "width": 6000,
+          "height": 4000
+        },
+        {
+          "caption": "La statue de la Liberté d’Odaiba devant le Rainbow Bridge",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Odaiba_Statue_of_Liberty_%26_Rainbow_Bridge_4.jpg/500px-Odaiba_Statue_of_Liberty_%26_Rainbow_Bridge_4.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Odaiba_Statue_of_Liberty_%26_Rainbow_Bridge_4.jpg/1280px-Odaiba_Statue_of_Liberty_%26_Rainbow_Bridge_4.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Odaiba_Statue_of_Liberty_%26_Rainbow_Bridge_4.jpg",
+          "author": "Zairon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2018-04-04",
+          "width": 4592,
+          "height": 3448
+        },
+        {
+          "caption": "Le parc marin en fin de journée",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Odaiba_beach_at_dusk.jpg/500px-Odaiba_beach_at_dusk.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Odaiba_beach_at_dusk.jpg/1280px-Odaiba_beach_at_dusk.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Odaiba_beach_at_dusk.jpg",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2022-06-12",
+          "width": 4032,
+          "height": 3024
+        }
+      ]
+    },
+    {
+      "name": "Tsukiji",
+      "ja": "築地",
+      "hook": "le marché extérieur, serré et bruyant",
+      "lat": 35.66539,
+      "lon": 139.77047,
+      "coordinateSource": "OpenStreetMap way/606978548 (marché extérieur de Tsukiji, Wikidata Q859471) via Nominatim",
+      "why": "Jusqu’en 2018, Tsukiji abritait un des marchés aux poissons les plus célèbres du monde. Le marché de gros est parti à Toyosu, mais le marché extérieur est resté : des centaines de boutiques dans quelques rues étroites, poisson, coquillages, algues, couteaux, et des comptoirs de sushi ouverts tôt. À côté, le temple Tsukiji Hongan-ji, bâti en 1934 dans un style inspiré de l’Inde.",
+      "shoot": "Les allées pleines : visages, tabliers, caisses, prix au feutre, au 50 mm et de près. Les étals vus de haut, pour la couleur. La façade de pierre du Hongan-ji, de face. Les images de la grande halle et des enchères au thon datent d’avant 2018 : ce marché-là n’est plus ici.",
+      "when": "Le matin : c’est là que le marché vit (le guide officiel parle de sushi au petit-déjeuner). Sur la photo prise un soir de juin à 18 h 30, les rideaux sont baissés.",
+      "december": "Le site du marché prévient que décembre est son mois le plus chargé, avec les achats pour les repas du Nouvel An : foule dense, comme sur les photos du 29 décembre 2011. Il demande de ne pas manger en marchant. Beaucoup de boutiques ferment les jours de fermeture du marché de gros : regarder le calendrier du site avant d’y aller.",
+      "station": "Tsukiji (métro Hibiya), Tsukijishijō (Toei Ōedo), Higashi-Ginza (métro Hibiya, Toei Asakusa) ; dix minutes à pied depuis Ginza.",
+      "keywords": "tsukiji marché poisson jogai outer market hongan-ji honganji sushi matin",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/central-tokyo/tsukiji/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : marché intérieur parti à Toyosu fin 2018, marché extérieur toujours en place, Tsukiji Hongan-ji (1934), stations, dix minutes à pied de Ginza."
+        },
+        {
+          "url": "https://www.tsukiji.or.jp/english/",
+          "read": "2026-12-03",
+          "what": "Site du marché extérieur, en anglais : décembre très chargé (achats du Nouvel An), ne pas manger en marchant."
+        },
+        {
+          "url": "https://www.tsukiji.or.jp/",
+          "read": "2026-12-03",
+          "what": "Site du marché extérieur, en japonais : calendrier des jours de fermeture. Les heures d’ouverture des boutiques n’ont pas été vérifiées."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Une rue du marché extérieur, le 29 décembre 2011",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tsukiji_Outer_Market_-06.jpg/500px-Tsukiji_Outer_Market_-06.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tsukiji_Outer_Market_-06.jpg/1280px-Tsukiji_Outer_Market_-06.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tsukiji_Outer_Market_-06.jpg",
+          "author": "Aimaimyi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "2011-12-29",
+          "width": 2592,
+          "height": 1944
+        },
+        {
+          "caption": "La foule des achats de fin d’année, le 29 décembre 2011",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tsukiji_Outer_Market_-02.jpg/500px-Tsukiji_Outer_Market_-02.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tsukiji_Outer_Market_-02.jpg/1280px-Tsukiji_Outer_Market_-02.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tsukiji_Outer_Market_-02.jpg",
+          "author": "Aimaimyi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "2011-12-29",
+          "width": 2592,
+          "height": 1944
+        },
+        {
+          "caption": "Le marché extérieur, le 29 décembre 2011",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tsukiji_Outer_Market_-05.jpg/500px-Tsukiji_Outer_Market_-05.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tsukiji_Outer_Market_-05.jpg/1280px-Tsukiji_Outer_Market_-05.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tsukiji_Outer_Market_-05.jpg",
+          "author": "Aimaimyi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "2011-12-29",
+          "width": 2592,
+          "height": 1944
+        },
+        {
+          "caption": "Un étal de crabes et de coquillages",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tsukiji_Outer_Market_2.jpg/500px-Tsukiji_Outer_Market_2.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tsukiji_Outer_Market_2.jpg/1280px-Tsukiji_Outer_Market_2.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tsukiji_Outer_Market_2.jpg",
+          "author": "Aw1805",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "2014-07-01",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "caption": "Le temple Tsukiji Hongan-ji",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2019_Tsukiji_Honganji.jpg/500px-2019_Tsukiji_Honganji.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2019_Tsukiji_Honganji.jpg/1280px-2019_Tsukiji_Honganji.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:2019_Tsukiji_Honganji.jpg",
+          "author": "Kakidai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-05",
+          "width": 2500,
+          "height": 1564
+        },
+        {
+          "caption": "Une ruelle du marché un soir de pluie, rideaux baissés",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Alleyway_near_the_Tsukiji_fish_market_in_Tokyo%2C_Japan.jpg/500px-Alleyway_near_the_Tsukiji_fish_market_in_Tokyo%2C_Japan.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Alleyway_near_the_Tsukiji_fish_market_in_Tokyo%2C_Japan.jpg/1280px-Alleyway_near_the_Tsukiji_fish_market_in_Tokyo%2C_Japan.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Alleyway_near_the_Tsukiji_fish_market_in_Tokyo,_Japan.jpg",
+          "author": "Insightwm",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-06-18",
+          "width": 4608,
+          "height": 3072
+        }
+      ]
+    },
+    {
+      "name": "Nakameguro et Daikanyama",
+      "ja": "中目黒・代官山",
+      "hook": "une rivière en canal, des rues calmes",
+      "lat": 35.64414,
+      "lon": 139.69883,
+      "coordinateSource": "OpenStreetMap node/243887391 (gare de Nakameguro, Wikidata Q1132605) via Nominatim",
+      "why": "La Meguro coule dans un canal de béton bordé de cerisiers, de cafés et de petites boutiques : c’est l’axe de Nakameguro. Sous les voies, 700 m de bars et de magasins (Nakameguro Kōkashita). À dix minutes à pied, Daikanyama : rues arborées, boutiques, et la librairie Tsutaya de T-Site, trois pavillons reliés entre eux.",
+      "shoot": "La rivière dans l’axe depuis les petits ponts : murs de béton, branches qui se rejoignent, reflets. Les devantures ouvertes sur le quai. Le bâtiment du Starbucks Reserve Roastery, dessiné par Kengo Kuma. À Daikanyama, les façades et les terrasses de T-Site.",
+      "when": "En journée, par beau temps. Le quartier est surtout connu pour ses cerisiers en fleur, fin mars et début avril ; le reste de l’année il est calme.",
+      "december": "Pas de fleurs : des branches nues et les dernières feuilles rousses, comme sur les photos prises un 8 décembre. Le soleil bas laisse vite le canal à l’ombre : y aller en milieu de journée. Aucune illumination d’hiver n’a pu être vérifiée ici pour cette année.",
+      "station": "Nakameguro (Tōkyū Tōyoko, métro Hibiya) ; Daikanyama (Tōkyū Tōyoko), à 10 min à pied de Nakameguro et 15 min de Shibuya.",
+      "keywords": "meguro rivière canal cerisiers daikanyama t-site tsutaya starbucks roastery kengo kuma koukashita",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/southern-tokyo/nakameguro/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : rivière Meguro et ses cerisiers (fin mars, début avril), Nakameguro Kōkashita (700 m sous les voies), Starbucks Reserve Roastery dessiné par Kengo Kuma, lignes de la gare."
+        },
+        {
+          "url": "https://www.gotokyo.org/en/destinations/western-tokyo/daikanyama/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : rues arborées et boutiques, Daikanyama Tsutaya Books (T-Site, trois bâtiments reliés), accès et temps de marche."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "La Meguro un 8 décembre : dernières feuilles rousses",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Walk_along_Meguro_river_near_Nakameguro_8.jpg/500px-Walk_along_Meguro_river_near_Nakameguro_8.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Walk_along_Meguro_river_near_Nakameguro_8.jpg/1280px-Walk_along_Meguro_river_near_Nakameguro_8.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Walk_along_Meguro_river_near_Nakameguro_8.jpg",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2023-12-08",
+          "width": 4080,
+          "height": 3072
+        },
+        {
+          "caption": "Le canal de la Meguro, un 8 décembre",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Walk_along_Meguro_river_near_Nakameguro_4.jpg/500px-Walk_along_Meguro_river_near_Nakameguro_4.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Walk_along_Meguro_river_near_Nakameguro_4.jpg/1280px-Walk_along_Meguro_river_near_Nakameguro_4.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Walk_along_Meguro_river_near_Nakameguro_4.jpg",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2023-12-08",
+          "width": 3072,
+          "height": 4080,
+          "focus": "50% 55%"
+        },
+        {
+          "caption": "Une terrasse de Daikanyama T-Site",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Daikanyama_T-Site_%2852501525906%29.jpg/500px-Daikanyama_T-Site_%2852501525906%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Daikanyama_T-Site_%2852501525906%29.jpg/1280px-Daikanyama_T-Site_%2852501525906%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Daikanyama_T-Site_(52501525906).jpg",
+          "author": "Dick Thomas Johnson",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2022-09-03",
+          "width": 4000,
+          "height": 6000,
+          "focus": "50% 45%"
+        },
+        {
+          "caption": "La librairie Tsutaya de Daikanyama, en fin de journée",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Streetview_in_Daikanyama_%2879795%29.jpg/500px-Streetview_in_Daikanyama_%2879795%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Streetview_in_Daikanyama_%2879795%29.jpg/1280px-Streetview_in_Daikanyama_%2879795%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Streetview_in_Daikanyama_(79795).jpg",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2025-05-24",
+          "width": 4080,
+          "height": 3072
+        },
+        {
+          "caption": "Le Starbucks Reserve Roastery de Nakameguro",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Starbucks_Reserve_Roastery_Tokyo_-_Sep_09_2019.jpg/500px-Starbucks_Reserve_Roastery_Tokyo_-_Sep_09_2019.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Starbucks_Reserve_Roastery_Tokyo_-_Sep_09_2019.jpg/1280px-Starbucks_Reserve_Roastery_Tokyo_-_Sep_09_2019.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Starbucks_Reserve_Roastery_Tokyo_-_Sep_09_2019.jpg",
+          "author": "Nesnad",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2019-09-09",
+          "width": 4739,
+          "height": 4514
+        }
+      ]
+    },
+    {
+      "name": "Shimokitazawa",
+      "ja": "下北沢",
+      "hook": "fripes, petites rues, fils électriques",
+      "lat": 35.65963,
+      "lon": 139.66741,
+      "coordinateSource": "OpenStreetMap way/31856617 (下北沢南口商店街, rue commerçante de la sortie sud) via Nominatim",
+      "why": "Un quartier bas et serré, à quelques minutes de Shinjuku et de Shibuya : friperies, librairies, magasins de musique, cafés et bars, dans des rues étroites où l’on marche au milieu de la chaussée. Il ne s’anime vraiment qu’à partir de midi. Autour de la gare refaite, de nouveaux ensembles, Mikan Shimokita et Reload, ce dernier sur l’ancienne emprise des voies Odakyū.",
+      "shoot": "Les rues commerçantes pleines d’enseignes, de poteaux et de fils. Les portants de vêtements sortis dehors et les marchés de fripes en plein air. Les fresques et les devantures peintes, comme celle du Shimokita Garage Department (grand magasin Toyo). Le soir, les vitrines éclairées dans les rues calmes.",
+      "when": "L’après-midi pour la foule et les fripes, le début de soirée pour les lumières. Le matin, le quartier dort.",
+      "december": "Nuit vers 17 h : les deux ambiances, jour puis soir, tiennent dans le même après-midi.",
+      "station": "Shimo-Kitazawa (Odakyū, Keiō Inokashira) ; 7 min de Shinjuku par l’Odakyū.",
+      "keywords": "shimokita fripes vintage friperies librairies musique cafés reload mikan",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/western-tokyo/shimokitazawa/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : quartier bohème de fripes, librairies, magasins de musique et cafés, qui s’anime à partir de midi ; Mikan Shimokita et Reload ; lignes de la gare."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Une rue de Shimokitazawa, un soir de février 2026",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Shimokitazawa_Street_%2820260227194844%29.jpg/500px-Shimokitazawa_Street_%2820260227194844%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Shimokitazawa_Street_%2820260227194844%29.jpg/1280px-Shimokitazawa_Street_%2820260227194844%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Shimokitazawa_Street_(20260227194844).jpg",
+          "author": "深鸣",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2026-02-27",
+          "width": 6000,
+          "height": 4000
+        },
+        {
+          "caption": "Une rue commerçante en plein après-midi",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Walk_in_Shimokitazawa_5.jpg/500px-Walk_in_Shimokitazawa_5.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Walk_in_Shimokitazawa_5.jpg/1280px-Walk_in_Shimokitazawa_5.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Walk_in_Shimokitazawa_5.jpg",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2022-09-25",
+          "width": 4080,
+          "height": 3072
+        },
+        {
+          "caption": "Portants de fripes en plein air",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Walk_in_Shimokitazawa_6.jpg/500px-Walk_in_Shimokitazawa_6.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Walk_in_Shimokitazawa_6.jpg/1280px-Walk_in_Shimokitazawa_6.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Walk_in_Shimokitazawa_6.jpg",
+          "author": "Syced",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2022-09-25",
+          "width": 4080,
+          "height": 3072
+        },
+        {
+          "caption": "La fresque du Shimokita Garage Department (grand magasin Toyo), le soir",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Street_Mural_Advertising_the_Toyo_Department_Store_Annex_in_Shimokitazawa_%2853417094555%29.jpg/500px-Street_Mural_Advertising_the_Toyo_Department_Store_Annex_in_Shimokitazawa_%2853417094555%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Street_Mural_Advertising_the_Toyo_Department_Store_Annex_in_Shimokitazawa_%2853417094555%29.jpg/1280px-Street_Mural_Advertising_the_Toyo_Department_Store_Annex_in_Shimokitazawa_%2853417094555%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Street_Mural_Advertising_the_Toyo_Department_Store_Annex_in_Shimokitazawa_(53417094555).jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-10-17",
+          "width": 5686,
+          "height": 4264
+        },
+        {
+          "caption": "Une rue commerçante de Shimokitazawa (2013)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Dense_Street_in_Shimokitazawa_%2811919213554%29.jpg/500px-Dense_Street_in_Shimokitazawa_%2811919213554%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Dense_Street_in_Shimokitazawa_%2811919213554%29.jpg/1280px-Dense_Street_in_Shimokitazawa_%2811919213554%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Dense_Street_in_Shimokitazawa_(11919213554).jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2013-09-08",
+          "width": 4728,
+          "height": 3132
+        }
+      ]
+    },
+    {
+      "name": "Ikebukuro",
+      "ja": "池袋",
+      "hook": "la gare, les enseignes, la vue de Sunshine 60",
+      "lat": 35.73076,
+      "lon": 139.71314,
+      "coordinateSource": "OpenStreetMap node/2203471943 (Ikebukuro Station East Exit, arrêt de bus de la sortie est) via Nominatim",
+      "why": "Un des grands nœuds de transport de la ville, que le guide officiel décrit comme un quartier dynamique et sans façons. La gare est prise entre deux grands magasins, Tōbu et Seibu. Côté est, Sunshine City et sa tour de 60 étages ; autour, des rues de restaurants et de cinémas sous des arches d’enseignes. C’est aussi, avec Akihabara, un quartier de boutiques d’anime et de manga.",
+      "shoot": "La sortie est de la gare et sa foule. Les arches d’entrée des rues commerçantes, comme celle de Nishi-ichibangai. Les enseignes de nuit. Depuis l’observatoire du 60e étage de Sunshine 60, la ville à 360° : une nappe d’immeubles bas d’où sortent quelques tours.",
+      "when": "En fin de journée : monter à l’observatoire avant le coucher du soleil, redescendre pour les enseignes allumées.",
+      "december": "Coucher du soleil vers 16 h 30 : monter vers 15 h 45. Le 3 décembre, l’observatoire affichait 11 h à 21 h, dernière entrée 20 h 30.",
+      "station": "Ikebukuro (JR Yamanote, Saikyō et Shōnan-Shinjuku, Tōbu Tōjō, Seibu Ikebukuro, métro Marunouchi, Yūrakuchō et Fukutoshin).",
+      "practical": {
+        "Sunshine 60": "observatoire Tenbou-Park au 60e étage, à 251 m d’altitude, vue à 360°. Horaires affichés le 3 décembre 2026 : 11 h à 21 h, dernière entrée 20 h 30. Tarif non vérifié."
+      },
+      "keywords": "ikebukuro sunshine city sunshine 60 observatoire tenbou-park otome road anime seibu tobu",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/northern-tokyo/ikebukuro/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : quartier « dynamique et terre à terre », grands magasins Tōbu et Seibu, Sunshine City et son observatoire au 60e étage (251 m d’altitude, 360°), boutiques d’anime, lignes de la gare."
+        },
+        {
+          "url": "https://sunshinecity.jp/en/observatory/",
+          "read": "2026-12-03",
+          "what": "Sunshine 60 Observatory Tenbou-Park, en anglais : horaires du jour affichés le 3 décembre 2026."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "L’arche d’entrée de Nishi-ichibangai",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ikebukuro-Tokyo---2024-05_099.jpg/500px-Ikebukuro-Tokyo---2024-05_099.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ikebukuro-Tokyo---2024-05_099.jpg/1280px-Ikebukuro-Tokyo---2024-05_099.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ikebukuro-Tokyo---2024-05_099.jpg",
+          "author": "RuinDig/Yuki Uchida",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2024-05-24",
+          "width": 3648,
+          "height": 2736
+        },
+        {
+          "caption": "La sortie est de la gare",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ikebukuro_Station_east_exit_close_up_2023_Jan_13_02PM.jpeg/500px-Ikebukuro_Station_east_exit_close_up_2023_Jan_13_02PM.jpeg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ikebukuro_Station_east_exit_close_up_2023_Jan_13_02PM.jpeg/1280px-Ikebukuro_Station_east_exit_close_up_2023_Jan_13_02PM.jpeg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ikebukuro_Station_east_exit_close_up_2023_Jan_13_02PM.jpeg",
+          "author": "Nesnad",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "date": "2023-01-13",
+          "width": 7008,
+          "height": 3862
+        },
+        {
+          "caption": "L’entrée de Sunshine City, le soir",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sunshine_City_entrance_2025-10-29.jpg/500px-Sunshine_City_entrance_2025-10-29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sunshine_City_entrance_2025-10-29.jpg/1280px-Sunshine_City_entrance_2025-10-29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Sunshine_City_entrance_2025-10-29.jpg",
+          "author": "Asanagi",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2025-10-29",
+          "width": 4032,
+          "height": 3024
+        },
+        {
+          "caption": "La ville au crépuscule, depuis le sommet de Sunshine City",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/View_of_the_Tokyo_skyline_from_the_top_of_Sunshine_City.jpg/500px-View_of_the_Tokyo_skyline_from_the_top_of_Sunshine_City.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/View_of_the_Tokyo_skyline_from_the_top_of_Sunshine_City.jpg/1280px-View_of_the_Tokyo_skyline_from_the_top_of_Sunshine_City.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Tokyo_skyline_from_the_top_of_Sunshine_City.jpg",
+          "author": "Insightwm",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-03-29",
+          "width": 4608,
+          "height": 3072
+        },
+        {
+          "caption": "Enseignes d’Ikebukuro, de nuit (2007)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ikebukuro_at_night_-_panoramio.jpg/500px-Ikebukuro_at_night_-_panoramio.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ikebukuro_at_night_-_panoramio.jpg/1280px-Ikebukuro_at_night_-_panoramio.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ikebukuro_at_night_-_panoramio.jpg",
+          "author": "Tomi Mäkitalo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "2007-04-07",
+          "width": 3072,
+          "height": 2304
+        }
+      ]
+    },
+    {
+      "name": "Kagurazaka",
+      "ja": "神楽坂",
+      "hook": "ruelles pavées, lanternes, ancien quartier de geishas",
+      "lat": 35.70141,
+      "lon": 139.73946,
+      "coordinateSource": "OpenStreetMap way/1270865653 (temple Zenkoku-ji, Wikidata Q11418909) via Nominatim",
+      "why": "Une rue en pente et, de part et d’autre, un réseau de ruelles pavées. C’est un ancien quartier de geishas, où des restaurants traditionnels aux enseignes discrètes (ryōtei) voisinent avec des tables françaises. Au milieu de la rue principale, le temple rouge Zenkoku-ji, dédié à Bishamonten. Les ruelles Kakurenbo Yokochō et Hyōgo Yokochō ont gardé leurs pavés et leurs palissades de bois noir.",
+      "shoot": "Les ruelles pavées à la tombée du jour : lanternes, rideaux noren, palissades noires, un passant de dos. Les devantures éclairées des petits restaurants. Le Zenkoku-ji, rouge vif entre les immeubles.",
+      "when": "Entre chien et loup, quand les lanternes sont allumées et qu’il reste du bleu dans le ciel. Le week-end, la rue principale est fermée aux voitures.",
+      "december": "Heure bleue entre 16 h 45 et 17 h 15 environ : arriver vers 16 h, repérer les ruelles de jour, photographier quand les lanternes s’allument.",
+      "station": "Kagurazaka (métro Tōzai) ; Iidabashi (JR Chūō-Sōbu, métro, Toei Ōedo), en bas de la rue ; Ushigome-Kagurazaka (Toei Ōedo).",
+      "keywords": "kagurazaka ruelles pavés geisha ryotei zenkoku-ji bishamonten kakurenbo yokocho hyogo yokocho iidabashi",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/central-tokyo/kagurazaka/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : ancien quartier de geishas, ruelles pavées Kakurenbo Yokochō et Hyōgo Yokochō, temple Zenkoku-ji, rue principale fermée aux voitures le week-end, stations."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Kakurenbo Yokochō, ruelle pavée, à la tombée du jour",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04447.jpg/500px-Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04447.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04447.jpg/1280px-Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04447.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Evening_view_-_Kagurazaka,_Tokyo_-_DSC04447.jpg",
+          "author": "Daderot",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2016-08-31",
+          "width": 5472,
+          "height": 3648
+        },
+        {
+          "caption": "Une ruelle de Kagurazaka, le soir",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04547.jpg/500px-Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04547.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04547.jpg/1280px-Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04547.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Evening_view_-_Kagurazaka,_Tokyo_-_DSC04547.jpg",
+          "author": "Daderot",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2016-08-31",
+          "width": 5472,
+          "height": 3648
+        },
+        {
+          "caption": "Un restaurant éclairé au coin d’une ruelle",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04489.jpg/500px-Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04489.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04489.jpg/1280px-Evening_view_-_Kagurazaka%2C_Tokyo_-_DSC04489.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Evening_view_-_Kagurazaka,_Tokyo_-_DSC04489.jpg",
+          "author": "Daderot",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2016-08-31",
+          "width": 5472,
+          "height": 3648
+        },
+        {
+          "caption": "Le temple Zenkoku-ji",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Zenkoku-ji_-_Kagurazaka%2C_Tokyo_-_DSC04679.jpg/500px-Zenkoku-ji_-_Kagurazaka%2C_Tokyo_-_DSC04679.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Zenkoku-ji_-_Kagurazaka%2C_Tokyo_-_DSC04679.jpg/1280px-Zenkoku-ji_-_Kagurazaka%2C_Tokyo_-_DSC04679.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Zenkoku-ji_-_Kagurazaka,_Tokyo_-_DSC04679.jpg",
+          "author": "Daderot",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "date": "2016-08-31",
+          "width": 5472,
+          "height": 3648
+        },
+        {
+          "caption": "Kagurazaka, en fin d’après-midi",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kagurazaka_%2852364367900%29.jpg/500px-Kagurazaka_%2852364367900%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kagurazaka_%2852364367900%29.jpg/1280px-Kagurazaka_%2852364367900%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Kagurazaka_(52364367900).jpg",
+          "author": "nakashi",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "date": "2022-09-17",
+          "width": 4608,
+          "height": 3456
+        }
+      ]
+    },
+    {
+      "name": "Kōenji",
+      "ja": "高円寺",
+      "hook": "galeries marchandes, fripes, petits bars",
+      "lat": 35.70459,
+      "lon": 139.64906,
+      "coordinateSource": "OpenStreetMap way/702156692 (KOENJI pal, galerie marchande Pal) via Nominatim",
+      "why": "Un quartier de la ligne Chūō resté local : des galeries marchandes et des rues commerçantes (Pal, Look, Junjō, Nakadōri), des friperies, des bars minuscules et des salles de concert où le punk est chez lui. Rien de monumental : tout se passe à hauteur de rue.",
+      "shoot": "L’entrée de la galerie Pal et son toit vitré. Les abords de la gare de nuit, enseignes et carrefour. Les devantures de bars et de friperies : détails bricolés, vélos, plantes. Le soir, les ruelles autour des izakaya.",
+      "when": "En fin d’après-midi pour les fripes ouvertes, puis le soir, quand les rues se remplissent d’habitants venus manger et boire.",
+      "december": "Nuit vers 17 h. Une photo de novembre 2017 montre des décorations de Noël à l’entrée de la galerie Pal ; non vérifié pour cette année. La grande fête du quartier, l’Awa Odori, a lieu fin août.",
+      "station": "Kōenji (JR Chūō, environ 15 min de Shinjuku) ; Shin-Kōenji (métro Marunouchi) à 15 min à pied.",
+      "keywords": "koenji pal look junjo fripes vintage punk izakaya chuo awa odori",
+      "source": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/western-tokyo/koenji/index.html",
+          "read": "2026-12-03",
+          "what": "Guide officiel de Tokyo (GO TOKYO), en anglais : rues commerçantes Pal, Look, Junjō et Nakadōri, fripes, bars et salles de concert (punk), Awa Odori le dernier week-end d’août, accès par la ligne Chūō."
+        },
+        {
+          "url": "https://api.sunrise-sunset.org/json?lat=35.6812&lng=139.7671&date=2026-12-10&formatted=0",
+          "read": "2026-12-03",
+          "what": "Heures du soleil à Tokyo en décembre 2026 : coucher à 16 h 27 le 3, 16 h 28 le 10, 16 h 31 le 20, 16 h 37 le 31 ; fin du crépuscule civil vers 17 h. Direction du couchant (ouest-sud-ouest, environ 241°) et hauteur du soleil à midi (environ 32°) calculées pour ces dates."
+        }
+      ],
+      "photos": [
+        {
+          "caption": "Devant la gare de Kōenji, côté nord, de nuit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/At_K%C5%8Denji_Station%2C_K%C5%8Denji%2C_Suginami%2C_Tokyo%2C_Japan%2C_2024_May.jpg/500px-At_K%C5%8Denji_Station%2C_K%C5%8Denji%2C_Suginami%2C_Tokyo%2C_Japan%2C_2024_May.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/At_K%C5%8Denji_Station%2C_K%C5%8Denji%2C_Suginami%2C_Tokyo%2C_Japan%2C_2024_May.jpg/1280px-At_K%C5%8Denji_Station%2C_K%C5%8Denji%2C_Suginami%2C_Tokyo%2C_Japan%2C_2024_May.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:At_K%C5%8Denji_Station,_K%C5%8Denji,_Suginami,_Tokyo,_Japan,_2024_May.jpg",
+          "author": "Ximonic (Simo Räsänen)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-05-09",
+          "width": 5000,
+          "height": 3426
+        },
+        {
+          "caption": "L’entrée de la galerie marchande Pal",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Koenji_pal_2019.jpg/500px-Koenji_pal_2019.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Koenji_pal_2019.jpg/1280px-Koenji_pal_2019.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Koenji_pal_2019.jpg",
+          "author": "Suikotei",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-03-31",
+          "width": 4143,
+          "height": 3107
+        },
+        {
+          "caption": "Un bar de Kōenji-kita, le soir",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Steppen_Stone_in_K%C5%8Denji-kita%2C_K%C5%8Denji%2C_Suginami%2C_Tokyo%2C_Japan%2C_2024_May.jpg/500px-Steppen_Stone_in_K%C5%8Denji-kita%2C_K%C5%8Denji%2C_Suginami%2C_Tokyo%2C_Japan%2C_2024_May.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Steppen_Stone_in_K%C5%8Denji-kita%2C_K%C5%8Denji%2C_Suginami%2C_Tokyo%2C_Japan%2C_2024_May.jpg/1280px-Steppen_Stone_in_K%C5%8Denji-kita%2C_K%C5%8Denji%2C_Suginami%2C_Tokyo%2C_Japan%2C_2024_May.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Steppen_Stone_in_K%C5%8Denji-kita,_K%C5%8Denji,_Suginami,_Tokyo,_Japan,_2024_May.jpg",
+          "author": "Ximonic (Simo Räsänen)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-05-09",
+          "width": 5000,
+          "height": 3333
+        },
+        {
+          "caption": "Une devanture bricolée, à Kōenji",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Koenji_Street_Scene_%2853416682176%29.jpg/500px-Koenji_Street_Scene_%2853416682176%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Koenji_Street_Scene_%2853416682176%29.jpg/1280px-Koenji_Street_Scene_%2853416682176%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Koenji_Street_Scene_(53416682176).jpg",
+          "author": "Stephen Kelly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "date": "2023-10-22",
+          "width": 4032,
+          "height": 3024
+        },
+        {
+          "caption": "Décorations de Noël à l’entrée de la galerie Pal, en novembre 2017",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Koenji_Christmas_illuminations_%2837783768694%29.jpg/500px-Koenji_Christmas_illuminations_%2837783768694%29.jpg",
+          "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Koenji_Christmas_illuminations_%2837783768694%29.jpg/1280px-Koenji_Christmas_illuminations_%2837783768694%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Koenji_Christmas_illuminations_(37783768694).jpg",
+          "author": "nakashi",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "date": "2017-11-18",
+          "width": 4608,
+          "height": 3072
+        }
+      ]
+    }
+  ]
+}

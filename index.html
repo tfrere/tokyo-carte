@@ -25,7 +25,9 @@
      MapLibre GL JS (BSD-3-Clause) from a CDN, OpenFreeMap vector tiles (OpenMapTiles schema, OpenStreetMap data), no key.
      The page contacts unpkg.com (the map library) and tiles.openfreemap.org (style, tiles, fonts), and routing.openstreetmap.de
      only when a walk is asked for, and photon.komoot.io for the search beyond the chosen places.
-     A place's photo, when it has one, is loaded from its source's own site only when its card is opened (credited, linked, no referrer sent). -->
+     A place's photo, when it has one, is loaded from its source's own site only when its card is opened (credited, linked, no referrer sent).
+     A quartier's photos (<city>-quartiers.json) are Wikimedia Commons thumbnails (thumb.wikimedia.org), loaded only when its card is
+     opened, and the large one only when a thumbnail is tapped (credited, linked to its file page, no referrer sent). -->
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
 <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js" integrity="sha384-nXMl9YiLoSG5KBPTFgvxVuIqQQcqIvo0bFrvoEaGJC6r7IibIzF1S36Zbf/sKBtL" crossorigin="anonymous"></script>
 <style>
@@ -107,6 +109,7 @@
   #results .hit:active, #results .hit:first-child:not(:only-child) { background: rgb(255 255 255 / 0.05); }
   #results .hit i { grid-row: 1 / 3; width: 11px; height: 11px; border-radius: 50%; background: var(--c); }
   #results .hit i.zone { box-sizing: border-box; width: 14px; height: 14px; margin-left: -1.5px; background: none; border: 1.5px solid #f4efe3; opacity: 0.75; }
+  #results .hit i.quartier { width: 12px; height: 12px; border-radius: 3.5px; background: #f4efe3; }
   #results .hit b { font-weight: 500; color: #efece4; }
   #results .hit span { font-size: 13px; color: #8c949d; }
   #results .hit b, #results .hit span { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
@@ -130,6 +133,8 @@
   #key.picked button:not(.on):not(.crowd):not(.metro) { color: #7b838d; }
   #key.picked button:not(.on):not(.crowd):not(.metro) i { opacity: 0.4; }
   #key button[hidden] { display: none; }
+  /* the quartiers en photo: the square of their badge on the map */
+  #key button.quartiers i, #menu h3 i.quartier { border-radius: 3px; }
   #key button.on { border-color: var(--c); color: #fff; background: #20252c; }
 
   /* the card: a bottom sheet on a phone, the place it describes stays in the map above it */
@@ -162,6 +167,34 @@
   #card .photo img { display: block; width: 100%; height: 190px; object-fit: cover; object-position: var(--focus, 50% 50%); border-radius: 10px; background: #1b2026; }
   #card .photo figcaption { margin-top: 5px; font-size: 11.5px; color: #7f8892; }
   #card .photo figcaption a { color: #9db7d0; }
+  /* a quartier's photos: a row to swipe (the next one shows its edge), each one opens large; then its sections */
+  #card .shots { display: flex; gap: 8px; margin: 12px -18px 0; padding: 0 18px 2px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 18px; scrollbar-width: thin; scrollbar-color: #3a4048 transparent; }
+  #card .shots figure { flex: 0 0 84%; min-width: 0; margin: 0; scroll-snap-align: start; }
+  #card .shots figure:only-child { flex-basis: 100%; }
+  #card .shots button { display: block; width: 100%; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: #1b2026; cursor: zoom-in; }
+  #card .shots img { display: block; width: 100%; height: 200px; object-fit: cover; object-position: var(--focus, 50% 50%); }
+  #card .shots figcaption { margin-top: 5px; font-size: 12.5px; line-height: 1.35; color: #c9cdd2; }
+  #card .shots small, #viewer small { display: block; margin-top: 1px; font-size: 11.5px; color: #7f8892; }
+  #card .shots a, #viewer a { color: #9db7d0; }
+  #card h3 { margin: 16px 0 0; font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #9aa3ad; }
+  #card h3 + p { margin-top: 4px; }
+  /* a photo seen large, over everything: one photo a screen, swiped; the arrows where there is a pointer */
+  #viewer { position: fixed; z-index: 8; inset: 0; background: #0b0d10; }
+  #viewer[hidden] { display: none; }
+  #viewer .strip { display: flex; height: 100%; overflow-x: auto; overscroll-behavior: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  #viewer .strip::-webkit-scrollbar { display: none; }
+  #viewer figure { flex: 0 0 100%; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; margin: 0; padding: calc(60px + env(safe-area-inset-top)) 0 calc(14px + env(safe-area-inset-bottom)); scroll-snap-align: center; scroll-snap-stop: always; }
+  #viewer img { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
+  #viewer figcaption { padding: 10px 16px 0; font-size: 14px; line-height: 1.35; text-align: center; color: #e9e6de; }
+  #viewer button { position: absolute; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgb(255 255 255 / 0.1); color: #e9e6de; font-size: 22px; line-height: 1; cursor: pointer; }
+  #viewer .close { right: 10px; top: calc(8px + env(safe-area-inset-top)); }
+  #viewer .count { position: absolute; left: 16px; top: calc(20px + env(safe-area-inset-top)); margin: 0; font-size: 13px; color: #9aa3ad; }
+  #viewer .prev, #viewer .next { display: none; top: calc(50% - 22px); }
+  #viewer .prev { left: 12px; }
+  #viewer .next { right: 12px; }
+  @media (hover: hover) and (pointer: fine) { #viewer .prev, #viewer .next { display: block; } #viewer button[disabled] { opacity: 0.25; cursor: default; } }
+  /* a quartier's card is a page to read: on a phone its sheet may rise higher than a place's */
+  @media (max-width: 640px) { #card.guide { max-height: 68%; } }
   #card .sources { margin-top: 12px; font-size: 12.5px; color: #7f8892; }
   #card .sources a { color: #9db7d0; display: block; padding: 9px 0; overflow-wrap: anywhere; }
 
@@ -223,6 +256,7 @@
 <p id="toast" role="status" hidden></p>
 <p id="fail" hidden>La carte ne peut pas s’afficher sur cet appareil (WebGL indisponible, ou la bibliothèque de carte n’a pas pu être chargée). Les lieux restent dans la liste, avec leur lien vers Google Maps.</p>
 <aside id="card" aria-live="polite"></aside>
+<div id="viewer" role="dialog" aria-label="Photo en grand" hidden></div>
 <!-- the menu: the search (what is typed is no form and has no name, and nothing of it goes in the address; it leaves the page only for the
      OpenStreetMap search below the chosen places, Photon, three letters or more, after a pause), what the map shows, and the places -->
 <section id="menu" role="dialog" aria-label="Menu">
@@ -252,6 +286,7 @@ const INTERESTS = [
 const OTHER = '#b4bcc6'
 const BACK = '#7d8791'
 const HOME = '#e8b04a'
+const QUARTIER = '#f4efe3'
 const colorOf = id => INTERESTS.find(i => i.id === id)?.color ?? OTHER
 const labelOf = id => INTERESTS.find(i => i.id === id)?.label ?? id
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
@@ -352,7 +387,7 @@ const bare = name => name.replace(/\s*[（(［\[].*$/u, '').trim()
  * else a search by its name and neighbourhood (the card when one place answers, a short list otherwise), never a
  * bare pin at its coordinates. A zone has no card: the map opens on it.
  */
-const mapsLink = entry => entry.kind === 'zone'
+const mapsLink = entry => entry.kind === 'zone' || entry.kind === 'quartier'
   ? `https://www.google.com/maps/@?api=1&map_action=map&center=${entry.lat}%2C${entry.lon}&zoom=15`
   : entry.gmaps ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(entry.ask)}`
 
@@ -417,6 +452,35 @@ function homeImage() {
   return g.getImageData(0, 0, 56, 56)
 }
 
+/**
+ * A quartier's marker: a dark rounded square with a pale edge and a pale camera (a place's dot or a zone's note that
+ * falls on it stays readable), drawn at twice the screen's density; the tapped one is the same in reverse, edged in white.
+ */
+function quartierImage(picked = false) {
+  const canvas = Object.assign(document.createElement('canvas'), { width: 56, height: 56 })
+  const g = canvas.getContext('2d'), [ground, ink] = picked ? [QUARTIER, '#14171b'] : ['#1d2228', QUARTIER]
+  const box = (x, y, w, h, r) => { g.beginPath(); g.roundRect ? g.roundRect(x, y, w, h, r) : g.rect(x, y, w, h) }
+  box(4, 4, 48, 48, 13); g.fillStyle = ground; g.fill(); g.lineWidth = picked ? 4 : 3; g.strokeStyle = picked ? '#ffffff' : QUARTIER; g.stroke()
+  g.fillStyle = ink
+  box(14, 22, 28, 19, 4); g.fill()
+  box(22, 17, 12, 8, 2); g.fill()
+  g.beginPath(); g.arc(28, 31.5, 6, 0, 2 * Math.PI); g.fillStyle = ground; g.fill()
+  g.beginPath(); g.arc(28, 31.5, 2.8, 0, 2 * Math.PI); g.fillStyle = ink; g.fill()
+  return g.getImageData(0, 0, 56, 56)
+}
+/**
+ * A quartier en photo (<city>-quartiers.json) as an entry of the card and the search: its name is the card's title, its
+ * short line the subtitle; its photos and its sections (what to photograph, when, what December changes) are the card's own.
+ */
+const quartierEntry = q => ({
+  id: `quartier ${q.name}`, short: q.name, hook: q.name, name: q.hook ? q.hook[0].toUpperCase() + q.hook.slice(1) : '', nameJa: q.ja, lon: q.lon, lat: q.lat, interests: [], strength: 1,
+  why: q.why ?? '', verify: null, more: [['À photographier', q.shoot], ['Quand y aller', q.when], ['En décembre', q.december]].filter(([, text]) => text),
+  facts: [...(q.station ? [['Station', q.station]] : []), ...Object.entries(q.practical ?? {}).map(([k, v]) => [k[0].toUpperCase() + k.slice(1), v])],
+  area: null, keywords: `quartier photo ${q.keywords ?? ''}`, sources: (q.source ?? []).filter(s => s.url), photos: q.photos ?? [], kind: 'quartier', gmaps: null, ask: q.ja ?? q.name,
+})
+/** A photo's credit: its author and licence, linked to its file page on Wikimedia Commons, and its year. */
+const creditOf = p => `Photo : <a target="_blank" rel="noopener" href="${esc(p.page)}">${esc(p.author)}, ${esc(p.license)}</a>${p.date ? ` · ${esc(p.date.slice(0, 4))}` : ''}`
+
 /** The nights, from the lodging's two dates: "du sam. 21 au mer. 25 nov. (4 nuits)", and "21–25 nov." for the map. */
 const dayOf = (iso, options) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('fr-FR', { ...options, timeZone: 'UTC' })
 const nightsOf = h => Math.round((new Date(h.to) - new Date(h.from)) / 864e5)
@@ -439,16 +503,17 @@ async function main() {
   // the cities (cities.json, a line each) and the drawings of every landmark kind
   const [cities, glyphs, lodgings] = await Promise.all([json('cities.json'), json('landmark-icons.json'), json('homes.json').catch(() => ({ homes: [] }))])
   const loaded = new Map()
-  /** A city's places, zones and landmarks, read once: <id>.geojson, <id>-landmarks.json, and <id>-agenda.geojson where it has one. */
+  /** A city's places, zones and landmarks, read once: <id>.geojson, <id>-landmarks.json, and <id>-agenda.geojson and <id>-quartiers.json where it has them. */
   const load = city => {
-    if (!loaded.has(city.id)) loaded.set(city.id, Promise.all([json(`${city.id}.geojson`), json(`${city.id}-landmarks.json`), city.agenda ? json(`${city.id}-agenda.geojson`) : null, city.metro ? json(`${city.id}-metro.json`).catch(() => null) : null]).then(([file, marks, agenda, subway]) => {
+    if (!loaded.has(city.id)) loaded.set(city.id, Promise.all([json(`${city.id}.geojson`), json(`${city.id}-landmarks.json`), city.agenda ? json(`${city.id}-agenda.geojson`) : null, city.metro ? json(`${city.id}-metro.json`).catch(() => null) : null, city.quartiers ? json(`${city.id}-quartiers.json`).catch(() => null) : null]).then(([file, marks, agenda, subway, guide]) => {
       const { places, zones } = read(agenda ? [file, agenda] : [file])
       const landmarks = marks[city.id].map(l => ({ id: `repère ${l.name}`, short: l.name, hook: l.name, name: 'Repère de la ville', nameJa: l.ja, lon: l.lon, lat: l.lat, interests: [], strength: 1, why: '', verify: null, facts: [], area: null, sources: [], kind: 'landmark', icon: l.kind, gmaps: l.gmaps?.url ?? null, ask: l.ja ?? l.name }))
       // everything that is loaded can be opened and searched, whatever the city
       const homes = lodgings.homes.filter(h => h.city === city.id).sort((a, b) => a.from.localeCompare(b.from)).map(homeEntry)
-      const all = [...places, ...zones, ...landmarks, ...homes]
+      const quartiers = (guide?.quartiers ?? []).map(quartierEntry)
+      const all = [...places, ...zones, ...landmarks, ...homes, ...quartiers]
       for (const e of all) e.words = wordsOf(e)
-      return { ...city, start: file.city, places, zones, landmarks, homes, metro: subway?.lines ?? [], all, byId: new Map(all.map(e => [e.id, e])) }
+      return { ...city, start: file.city, places, zones, landmarks, homes, quartiers, metro: subway?.lines ?? [], all, byId: new Map(all.map(e => [e.id, e])) }
     }))
     return loaded.get(city.id)
   }
@@ -465,14 +530,14 @@ async function main() {
   // which city: the address's; else the first for a link older than the cities (a place or a view); else the city of tonight's lodging
   const first = cities.find(c => c.id === hashGet('ville')) ?? (hashGet('lieu') || hashGet('v') ? cities[0] : cities.find(c => c.id === tonight()[0]?.city) ?? cities.find(c => c.id === kept) ?? cities[0])
   let city = await load(first)
-  let { places, zones, landmarks, homes, metro, all, byId } = city
+  let { places, zones, landmarks, homes, quartiers, metro, all, byId } = city
   let map = null
 
   // ---- the card
   const card = document.getElementById('card')
   let shown = null
   const clearFound = () => map?.getSource('found')?.setData(collection([]))
-  const close = () => { clearRoute(); clearFound(); card.classList.remove('open'); document.body.classList.remove('carded'); shown = null; hashSet('lieu', null); map?.setFilter('picked', ['==', ['get', 'id'], '']); map?.setFilter('homes-picked', ['==', ['get', 'id'], '']) }
+  const close = () => { clearRoute(); clearFound(); card.classList.remove('open'); document.body.classList.remove('carded'); shown = null; hashSet('lieu', null); map?.setFilter('picked', ['==', ['get', 'id'], '']); map?.setFilter('homes-picked', ['==', ['get', 'id'], '']); map?.setFilter('quartiers-picked', ['==', ['get', 'id'], '']) }
 
   // ---- the walk: from where he is (or a point he taps) to the card's place, drawn on the map with its time.
   // The route comes from the OpenStreetMap foot router; it is sent the two points and nothing else, and only once he asks.
@@ -567,23 +632,33 @@ async function main() {
     clearRoute()
     if (entry.kind !== 'search') clearFound()
     const facts = entry.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')
-    const tag = entry.kind === 'zone' ? 'Quartier' : entry.kind === 'home' ? 'Hébergement' : entry.kind === 'landmark' ? 'Repère' : entry.kind === 'search' ? 'OpenStreetMap' : '★'.repeat(entry.strength)
+    // a quartier asked for (the list, the search, a link) while its layer is hidden: the layer comes back;
+    // its card is read before it is walked to: the walk comes after its text, not before as on a place's card
+    if (entry.kind === 'quartier' && !quartiersOn) { quartiersOn = true; showQuartiers() }
+    const tag = entry.kind === 'zone' ? 'Quartier' : entry.kind === 'quartier' ? 'Quartier en photo' : entry.kind === 'home' ? 'Hébergement' : entry.kind === 'landmark' ? 'Repère' : entry.kind === 'search' ? 'OpenStreetMap' : '★'.repeat(entry.strength)
     card.innerHTML = `<button class="close" type="button" aria-label="Fermer">×</button>
       <div class="tags">${entry.interests.map(i => `<span style="--c:${colorOf(i)}"><i></i>${esc(labelOf(i))}</span>`).join('')}<span>${tag}</span>${entry.area ? `<span>${esc(entry.area)}</span>` : ''}</div>
       <h1>${esc(entry.hook || entry.short)}</h1>
       ${entry.kind === 'landmark' || !entry.name ? '' : `<h2>${esc(entry.name)}${entry.nameJa ? ` · ${esc(entry.nameJa)}` : ''}</h2>`}
       ${entry.photo ? `<figure class="photo" style="--focus:${esc(entry.photo.focus ?? '50% 50%')}"><img src="${esc(entry.photo.url)}" alt="${esc(entry.photo.alt ?? entry.short)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>Photo : <a target="_blank" rel="noopener" href="${esc(entry.photo.link)}">${esc(entry.photo.credit)}</a></figcaption></figure>` : ''}
-      <div class="walk"></div>
+      ${entry.photos?.length ? `<div class="shots">${entry.photos.map((p, i) => `<figure style="--focus:${esc(p.focus ?? '50% 50%')}"><button type="button" data-shot="${i}" aria-label="Voir la photo en grand"><img src="${esc(p.thumb)}" alt="${esc(p.caption)}" loading="lazy" referrerpolicy="no-referrer"></button><figcaption>${esc(p.caption)}<small>${creditOf(p)}</small></figcaption></figure>`).join('')}</div>` : ''}
+      ${entry.kind === 'quartier' ? '' : '<div class="walk"></div>'}
       ${entry.verify ? `<p class="warn">À vérifier : ${esc(entry.verify)}</p>` : ''}
       ${entry.why ? `<p>${esc(entry.why)}</p>` : ''}
+      ${(entry.more ?? []).map(([title, text]) => `<h3>${esc(title)}</h3><p>${esc(text)}</p>`).join('')}
       ${facts ? `<dl>${facts}</dl>` : ''}
-      <a class="gmaps" target="_blank" rel="noopener" href="${esc(mapsLink(entry))}">${entry.kind === 'zone' || entry.approx ? 'Voir le quartier dans Google Maps' : 'Ouvrir dans Google Maps'}</a>
+      ${entry.kind === 'quartier' ? '<div class="walk"></div>' : ''}
+      <a class="gmaps" target="_blank" rel="noopener" href="${esc(mapsLink(entry))}">${entry.kind === 'zone' || entry.kind === 'quartier' || entry.approx ? 'Voir le quartier dans Google Maps' : 'Ouvrir dans Google Maps'}</a>
       ${entry.kind === 'search' ? '' : '<button class="share" type="button">Partager ce lieu</button>'}
       ${entry.sources.length ? `<div class="sources">Sources${entry.sources.map(s => `<a target="_blank" rel="noopener" href="${esc(s.url)}">${esc(s.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>`).join('')}</div>` : ''}`
     card.scrollTop = 0
     card.classList.add('open'); document.body.classList.add('carded')
+    card.classList.toggle('guide', entry.kind === 'quartier')
     card.querySelector('.close').onclick = close
     card.querySelector('.photo img')?.addEventListener('error', event => event.target.closest('.photo').remove())
+    for (const img of card.querySelectorAll('.shots img')) img.addEventListener('error', () => img.closest('figure').remove())
+    const shots = card.querySelector('.shots')
+    if (shots) shots.onclick = event => { const button = event.target.closest('button'); if (button) view(entry.photos, Number(button.dataset.shot)) }
     walk(entry, card.querySelector('.walk'))
     // opened from the home screen there is no address bar: the place's link is shared from here (the place alone, not the view)
     const shareButton = card.querySelector('.share')
@@ -602,19 +677,48 @@ async function main() {
     if (!map) return
     map.setFilter('picked', ['==', ['get', 'id'], entry.kind === 'place' ? entry.id : ''])
     map.setFilter('homes-picked', ['==', ['get', 'id'], entry.kind === 'home' ? entry.id : ''])
+    map.setFilter('quartiers-picked', ['==', ['get', 'id'], entry.kind === 'quartier' ? entry.id : ''])
     // the sheet covers the lower part of a phone: the place goes to the middle of what is left of the map
     const offset = phone() ? [0, -card.offsetHeight / 2] : [0, 0]
     // a zone is framed whole, in what the title, the search and the card leave of the map
     if (fly && entry.kind === 'zone') map.fitBounds(entry.round.reduce((box, c) => box.extend(c), new maplibregl.LngLatBounds()), { padding: phone() ? { top: 130, bottom: card.offsetHeight + 24, left: 24, right: 24 } : { top: 140, bottom: 130, left: 430, right: 60 }, maxZoom: 14, duration: 900 })
-    else if (fly) map.flyTo({ center: [entry.lon, entry.lat], zoom: Math.max(map.getZoom(), 15), offset, duration: 900 })
+    else if (fly) map.flyTo({ center: [entry.lon, entry.lat], zoom: Math.max(map.getZoom(), entry.kind === 'quartier' ? 14 : 15), offset, duration: 900 })
     else if (phone()) map.easeTo({ center: [entry.lon, entry.lat], offset, duration: 400 })
   }
+
+  // ---- a quartier's photo seen large: the 1280 px image, asked of Wikimedia Commons only now, the one shown and its two
+  // neighbours; swiped on a phone, the arrows (on the screen or the keyboard) on a computer
+  const viewer = document.getElementById('viewer')
+  let viewed = 0
+  const unview = () => { viewer.hidden = true; viewer.innerHTML = '' }
+  function view(photos, start) {
+    viewer.innerHTML = `<div class="strip">${photos.map(p => `<figure><img data-src="${esc(p.full)}" alt="${esc(p.caption)}" referrerpolicy="no-referrer"><figcaption>${esc(p.caption)}<small>${creditOf(p)} · Wikimedia Commons</small></figcaption></figure>`).join('')}</div><p class="count"></p><button class="close" type="button" aria-label="Fermer la photo">×</button><button class="prev" type="button" aria-label="Photo précédente">‹</button><button class="next" type="button" aria-label="Photo suivante">›</button>`
+    const strip = viewer.querySelector('.strip'), images = [...strip.querySelectorAll('img')], [count, , prev, next] = [...viewer.children].slice(1)
+    const at = i => {
+      viewed = Math.min(photos.length - 1, Math.max(0, i))
+      for (const img of images.slice(Math.max(0, viewed - 1), viewed + 2)) if (!img.src) img.src = img.dataset.src
+      count.textContent = `${viewed + 1} / ${photos.length}`
+      prev.disabled = viewed === 0; next.disabled = viewed === photos.length - 1
+    }
+    const to = (i, behavior = 'smooth') => strip.scrollTo({ left: Math.min(photos.length - 1, Math.max(0, i)) * strip.clientWidth, behavior })
+    viewer.hidden = false
+    at(start); to(start, 'instant')
+    strip.onscroll = () => at(Math.round(strip.scrollLeft / strip.clientWidth))
+    viewer.querySelector('.close').onclick = unview
+    prev.onclick = () => to(viewed - 1); next.onclick = () => to(viewed + 1)
+  }
+  document.addEventListener('keydown', event => {
+    if (viewer.hidden) return
+    if (event.key === 'Escape') unview()
+    if (event.key === 'ArrowLeft') viewer.querySelector('.prev').click()
+    if (event.key === 'ArrowRight') viewer.querySelector('.next').click()
+  })
 
   // ---- the menu's list: the places by interest, to browse (the key's picked interests narrow it), each one flies to its place
   const menu = document.getElementById('menu'), items = menu.querySelector('.items')
   function fill() {
-    const found = picked.size ? places.filter(p => p.interests.some(i => picked.has(i))) : places, lodged = picked.size ? [] : homes
-    items.innerHTML = [lodged.length ? `<h3 style="--c:${HOME}"><i></i>Hébergements</h3>${lodged.map(h => `<button class="place" type="button" data-id="${esc(h.id)}"><b>${esc(h.short)}</b><span>${esc(h.span)} · ${esc(h.area)}</span></button>`).join('')}` : '', ...INTERESTS.map(interest => {
+    const found = picked.size ? places.filter(p => p.interests.some(i => picked.has(i))) : places, lodged = picked.size ? [] : homes, guided = picked.size || !quartiersOn ? [] : quartiers
+    items.innerHTML = [lodged.length ? `<h3 style="--c:${HOME}"><i></i>Hébergements</h3>${lodged.map(h => `<button class="place" type="button" data-id="${esc(h.id)}"><b>${esc(h.short)}</b><span>${esc(h.span)} · ${esc(h.area)}</span></button>`).join('')}` : '', guided.length ? `<h3 style="--c:${QUARTIER}"><i class="quartier"></i>Quartiers en photo</h3>${guided.map(q => `<button class="place" type="button" data-id="${esc(q.id)}"><b>${esc(q.short)}</b><span>${esc(q.name)}</span></button>`).join('')}` : '', ...INTERESTS.map(interest => {
       const group = found.filter(p => p.interests[0] === interest.id).sort((a, b) => b.strength - a.strength || a.short.localeCompare(b.short, 'fr'))
       return group.length ? `<h3 style="--c:${interest.color}"><i></i>${esc(interest.label)}</h3>${group.map(p => `<button class="place" type="button" data-id="${esc(p.id)}"><b>${esc(p.short)}</b><span>${esc(p.hook)}${p.area ? ` · ${esc(p.area)}` : ''}</span></button>`).join('')}` : ''
     })].join('') || '<p class="none">Aucun lieu.</p>'
@@ -634,8 +738,8 @@ async function main() {
 
   // ---- the search on the map: places, zones and landmarks alike, whatever the key shows; a result opens as a tap on the map does
   const bar = document.getElementById('title'), field = menu.querySelector('input'), clear = menu.querySelector('.clear'), results = document.getElementById('results')
-  const dotOf = e => e.kind === 'zone' ? '<i class="zone"></i>' : e.kind === 'home' ? `<i style="--c:${HOME}"></i>` : `<i style="--c:${e.kind === 'landmark' ? BACK : colorOf(e.interests[0])}"></i>`
-  const whereOf = e => e.kind === 'home' ? `${e.span} · ${e.area}` : [e.kind === 'zone' ? 'Quartier' : e.kind === 'landmark' ? 'Repère' : e.area, e.kind === 'landmark' ? null : e.hook].filter(Boolean).join(' · ')
+  const dotOf = e => e.kind === 'zone' ? '<i class="zone"></i>' : e.kind === 'quartier' ? '<i class="quartier"></i>' : e.kind === 'home' ? `<i style="--c:${HOME}"></i>` : `<i style="--c:${e.kind === 'landmark' ? BACK : colorOf(e.interests[0])}"></i>`
+  const whereOf = e => e.kind === 'home' ? `${e.span} · ${e.area}` : e.kind === 'quartier' ? `Quartier en photo · ${e.name}` : [e.kind === 'zone' ? 'Quartier' : e.kind === 'landmark' ? 'Repère' : e.area, e.kind === 'landmark' ? null : e.hook].filter(Boolean).join(' · ')
   let found = []
 
   // ---- and beyond the chosen places, whatever OpenStreetMap knows (towns, districts, streets, addresses, shops) by Photon,
@@ -703,7 +807,7 @@ async function main() {
   function choose(entry) {
     rest()
     // a place the key had set back comes forward: the key lets go
-    if (picked.size && entry.kind !== 'landmark' && entry.kind !== 'home' && !entry.interests.some(i => picked.has(i))) { picked.clear(); showPicked() }
+    if (picked.size && entry.kind !== 'landmark' && entry.kind !== 'home' && entry.kind !== 'quartier' && !entry.interests.some(i => picked.has(i))) { picked.clear(); showPicked() }
     open(entry, { fly: true })
   }
   // a narrow field would cut the long invitation mid-word: it gets a shorter one that fits
@@ -726,6 +830,24 @@ async function main() {
   // the day's crowd is one more chip, last, where a thumb is; it is not an interest
   const crowdButton = Object.assign(document.createElement('button'), { type: 'button', className: 'crowd', hidden: true, innerHTML: '<i></i><span class="long">Affluence de jour</span><span class="short">Affluence</span>' })
   crowdButton.style.setProperty('--c', '#f2784b'); crowdButton.setAttribute('aria-pressed', 'false')
+  // the quartiers en photo are one more chip, on from the start: it hides and shows their layer (the map's badges, the list's
+  // group), and the choice is kept in the page's storage as one word
+  let quartiersOn = (() => { try { return localStorage.getItem('quartiers') !== 'non' } catch { return true } })()
+  const quartiersButton = Object.assign(document.createElement('button'), { type: 'button', className: 'quartiers' })
+  quartiersButton.style.setProperty('--c', QUARTIER)
+  const showQuartiers = () => {
+    quartiersButton.hidden = quartiers.length === 0
+    quartiersButton.innerHTML = `<i></i><span class="long">Quartiers en photo</span><span class="short">Quartiers</span> <small>${quartiers.length}</small>`
+    quartiersButton.classList.toggle('on', quartiersOn); quartiersButton.setAttribute('aria-pressed', quartiersOn)
+    if (map?.getLayer('quartiers')) for (const layer of ['quartiers', 'quartiers-picked']) map.setLayoutProperty(layer, 'visibility', quartiersOn ? 'visible' : 'none')
+    fill()
+  }
+  quartiersButton.onclick = () => {
+    quartiersOn = !quartiersOn
+    try { localStorage.setItem('quartiers', quartiersOn ? 'oui' : 'non') } catch {}
+    if (!quartiersOn && shown?.kind === 'quartier') close()
+    showQuartiers()
+  }
   // the underground lines: drawn quiet on the map from the start; the menu's metro group hides them all, or lights the ones asked for
   let metroOn = true
   const metroGroup = document.getElementById('metro-group'), metroLines = metroGroup.querySelector('.lines'), metroToggle = metroGroup.querySelector('.metro-toggle')
@@ -759,8 +881,9 @@ async function main() {
     lit.has(id) ? lit.delete(id) : lit.add(id)
     light()
   }
-  const fillKey = () => { chips.innerHTML = INTERESTS.filter(i => count(i.id) > 0).map(i => `<button type="button" data-id="${i.id}" style="--c:${i.color}" aria-pressed="false"><i></i><span class="long">${i.label}</span><span class="short">${i.short}</span> <small>${count(i.id)}</small></button>`).join(''); chips.append(crowdButton) }
+  const fillKey = () => { chips.innerHTML = INTERESTS.filter(i => count(i.id) > 0).map(i => `<button type="button" data-id="${i.id}" style="--c:${i.color}" aria-pressed="false"><i></i><span class="long">${i.label}</span><span class="short">${i.short}</span> <small>${count(i.id)}</small></button>`).join(''); chips.append(quartiersButton, crowdButton) }
   fillKey()
+  showQuartiers()
   const credit = document.getElementById('credit')
   new ResizeObserver(() => document.documentElement.style.setProperty('--key-h', `${credit.offsetHeight}px`)).observe(credit)
 
@@ -789,15 +912,15 @@ async function main() {
   const around = () => (phone() ? { top: 178, bottom: 150, left: 24, right: 24 } : { top: 70, bottom: 110, left: 70, right: 70 })
   const drawn = () => ({
     zones: collection(zones.map(z => ({ type: 'Feature', geometry: { type: 'Polygon', coordinates: [[...z.round, z.round[0]]] }, properties: point(z).properties }))),
-    'zone-notes': collection(zones.map(point)), places: collection(places.map(point)), landmarks: collection(landmarks.map(point)), homes: collection(homes.map(homePoint)), metro: collection(metro.map(l => ({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: l.lines }, properties: { id: l.id, ref: l.ref, label: `${l.ref} · ${l.name}`, color: l.color } }))),
+    'zone-notes': collection(zones.map(point)), places: collection(places.map(point)), landmarks: collection(landmarks.map(point)), quartiers: collection(quartiers.map(point)), homes: collection(homes.map(homePoint)), metro: collection(metro.map(l => ({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: l.lines }, properties: { id: l.id, ref: l.ref, label: `${l.ref} · ${l.name}`, color: l.color } }))),
   })
   /** Another city: its places on the same map, seen whole; the card, the key, the list and the search start again. */
   async function go(id) {
     const next = await load(cities.find(c => c.id === id))
     close(); rest(); hideTip()
     field.value = ''
-    city = next; ({ places, zones, landmarks, homes, metro, all, byId } = next)
-    answer(); picked.clear(); fillKey(); showPicked(); named(); showMetro()
+    city = next; ({ places, zones, landmarks, homes, quartiers, metro, all, byId } = next)
+    answer(); picked.clear(); fillKey(); showPicked(); named(); showMetro(); showQuartiers()
     // the city chosen is what a launch from the home screen comes back to: its id, never a position or a view
     try { localStorage.setItem('ville', city.id) } catch {}
     if (!map) return
@@ -861,6 +984,8 @@ async function main() {
   for (const [kind, glyph] of Object.entries(glyphs)) if (!kind.startsWith('_')) map.addImage(`badge-${kind}`, badgeImage(glyph), { pixelRatio: 2 })
 
   map.addImage('home', homeImage(), { pixelRatio: 2 })
+  map.addImage('quartier', quartierImage(), { pixelRatio: 2 })
+  map.addImage('quartier-picked', quartierImage(true), { pixelRatio: 2 })
 
   for (const [source, data] of Object.entries(drawn())) map.addSource(source, { type: 'geojson', data })
 
@@ -974,7 +1099,7 @@ async function main() {
     tip.style.top = `${Math.round(Math.max(top, Math.min(above, bottom - h)))}px`
   }
   hideTip = () => { if (tip.hidden && !litTip.length) return; tip.hidden = true; litTip = []; light() }
-  const PLACED = ['homes', 'picked', 'dots', 'dots-back', 'names', 'landmarks', 'zone-notes']
+  const PLACED = ['homes', 'picked', 'dots', 'dots-back', 'names', 'quartiers', 'landmarks', 'zone-notes']
   const canHover = matchMedia('(hover: hover) and (pointer: fine)').matches
   if (canHover) {
     let frame = 0
@@ -1037,6 +1162,20 @@ async function main() {
   map.addLayer({ id: 'route-casing', type: 'line', source: 'route', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': 'rgb(4 6 9 / 0.92)', 'line-width': width(5, 11) } }, 'landmarks')
   map.addLayer({ id: 'route', type: 'line', source: 'route', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#8ec5ff', 'line-width': width(2.5, 6) } }, 'landmarks')
   map.addLayer({ id: 'route-start', type: 'circle', source: 'route-start', paint: { 'circle-radius': 6.5, 'circle-color': '#ffffff', 'circle-stroke-color': '#3b82c4', 'circle-stroke-width': 3 } })
+
+  // the quartiers en photo: a camera badge each, always drawn, standing just above its point (a place's dot at the same
+  // point stays in view under it), over the landmarks and under his places: a dot, a place's name and a zone's note are
+  // placed before a quartier's name, which goes under its point, else beside its badge, else is not drawn
+  const badge = { 'icon-size': ['interpolate', ['linear'], ['zoom'], 9, 0.62, 12, 0.8, 15, 0.95], 'icon-anchor': 'bottom', 'icon-offset': [0, -2], 'icon-overlap': 'always', 'icon-padding': 0 }
+  map.addLayer({ id: 'quartiers', type: 'symbol', source: 'quartiers',
+    layout: {
+      ...badge, 'icon-image': 'quartier',
+      'text-field': ['step', ['zoom'], '', 11, ['get', 'name']], 'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-max-width': 8, 'text-padding': 2, 'text-optional': true,
+      'text-variable-anchor-offset': ['top', [0, 0.5], 'left', [1.25, -1.2], 'right', [-1.25, -1.2]], 'text-justify': 'auto',
+    },
+    paint: { 'text-color': QUARTIER, 'text-halo-color': C.halo, 'text-halo-width': 1.6 } })
+  map.addLayer({ id: 'quartiers-picked', type: 'symbol', source: 'quartiers', filter: ['==', ['get', 'id'], ''], layout: { ...badge, 'icon-image': 'quartier-picked', 'icon-ignore-placement': true } })
+  showQuartiers()
 
   // a disc's size on screen, by importance; the image's disc is 8 px
   const sized = (a, b, c, k = 1) => ['interpolate', ['linear'], ['zoom'], 10, ['match', ['get', 'strength'], 3, (a[2] * k) / 8, 2, (a[1] * k) / 8, (a[0] * k) / 8], 14, ['match', ['get', 'strength'], 3, (b[2] * k) / 8, 2, (b[1] * k) / 8, (b[0] * k) / 8], 17, ['match', ['get', 'strength'], 3, (c[2] * k) / 8, 2, (c[1] * k) / 8, (c[0] * k) / 8]]
@@ -1159,14 +1298,14 @@ async function main() {
     },
     paint: { 'text-color': '#f0f2f5', 'text-halo-color': C.halo, 'text-halo-width': 1.6 } })
 
-  // ---- taps: a place first, then a landmark, then a zone (its note, or its ground while the zones are what is shown)
+  // ---- taps: a place first, then a quartier en photo, then a landmark, then a zone (its note, or its ground while the zones are what is shown)
   map.on('click', event => {
     if (onStart) { const start = onStart; onStart = null; return start([event.lngLat.lng, event.lngLat.lat]) }
     if (crowd && map.getLayoutProperty('crowd', 'visibility') === 'visible') crowdAt(event.lngLat)
     const { x, y } = event.point
-    const hits = map.queryRenderedFeatures([[x - 14, y - 14], [x + 14, y + 14]], { layers: ['homes', 'picked', 'dots', 'dots-back', 'names', 'landmarks', 'zone-notes', 'zones-fill'] })
+    const hits = map.queryRenderedFeatures([[x - 14, y - 14], [x + 14, y + 14]], { layers: ['homes', 'picked', 'dots', 'dots-back', 'names', 'quartiers', 'landmarks', 'zone-notes', 'zones-fill'] })
     const near = source => hits.filter(h => h.source === source).sort((a, b) => { const d = h => { const p = map.project(h.geometry.coordinates); return Math.hypot(p.x - x, p.y - y) }; return d(a) - d(b) })[0]
-    const placed = near('homes') ?? near('places') ?? near('landmarks') ?? hits.find(h => h.source === 'zone-notes')
+    const placed = near('homes') ?? near('places') ?? near('quartiers') ?? near('landmarks') ?? hits.find(h => h.source === 'zone-notes')
     // a line comes after everything of his that is placed, and before a zone's ground, which a line crosses and which has its note to be opened by
     const lines = placed ? [] : linesAt(x, y, canHover ? 8 : 14)
     if (lit.size) { lit.clear(); light() }
@@ -1176,7 +1315,7 @@ async function main() {
     if (!hit) return close()
     open(byId.get(hit.properties.id))
   })
-  for (const layer of ['homes', 'dots', 'dots-back', 'names', 'landmarks', 'zone-notes']) {
+  for (const layer of ['homes', 'dots', 'dots-back', 'names', 'quartiers', 'landmarks', 'zone-notes']) {
     map.on('mouseenter', layer, () => (map.getCanvas().style.cursor = 'pointer'))
     map.on('mouseleave', layer, () => (map.getCanvas().style.cursor = ''))
   }
@@ -1184,7 +1323,7 @@ async function main() {
   // a shared link opens its place; without a view of its own, the map goes there
   const asked = byId.get(decodeURIComponent(hashGet('lieu') ?? ''))
   if (asked) open(asked, { fly: !hadView })
-  window.__carte = { open: (id, options) => open(byId.get(id), options), go, get city() { return city.id }, get places() { return places }, get zones() { return zones }, get landmarks() { return landmarks }, get homes() { return homes }, noteHalf, level: () => (map.getZoom() < MIDDLE ? 'loin' : map.getZoom() < NEAR ? 'milieu' : 'près') }
+  window.__carte = { open: (id, options) => open(byId.get(id), options), go, get city() { return city.id }, get places() { return places }, get zones() { return zones }, get landmarks() { return landmarks }, get homes() { return homes }, get quartiers() { return quartiers }, noteHalf, level: () => (map.getZoom() < MIDDLE ? 'loin' : map.getZoom() < NEAR ? 'milieu' : 'près') }
   document.documentElement.dataset.state = 'ready'
 }
 main().catch(error => { console.error(error); document.getElementById('fail').hidden = false })
